@@ -1,1069 +1,1211 @@
 <!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niranjan C S Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        cinema: {
-                            base: '#0B0C10',
-                            card: '#12141C',
-                            border: '#232734',
-                            accent: '#E5A93C',
-                            accentHover: '#f5be56',
-                            textMuted: '#94A3B8'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Outfit', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #0B0C10; color: #F3F4F6; }
-        h1, h2, h3, h4, .font-display { font-family: 'Outfit', sans-serif; }
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #0B0C10; }
-        ::-webkit-scrollbar-thumb { background: #232734; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #E5A93C; }
-        .image-compare-container { position: relative; overflow: hidden; user-select: none; touch-action: pan-y; }
-        .image-compare-after { position: absolute; top: 0; left: 0; height: 100%; width: 50%; overflow: hidden; }
-        .image-compare-after img { position: absolute; top: 0; left: 0; height: 100%; max-width: none; }
-        .slider-handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background-color: #E5A93C; cursor: ew-resize; transform: translateX(-50%); z-index: 20; }
-        .slider-button { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background-color: #E5A93C; color: #0B0C10; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 12px rgba(229, 169, 60, 0.6); }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niranjan C S | Filmmaker, Cinematographer &amp; Colorist</title>
+<meta name="description" content="Portfolio of Niranjan C S: director, cinematographer, editor and DaVinci Resolve colorist. Short films, music videos, brand reels and portrait photography.">
+<meta name="theme-color" content="#0B0C10">
+<!-- SOCIAL PREVIEWS: after deploying, replace YOUR-DOMAIN.com below with your real domain (og:image must be an absolute URL) -->
+<meta property="og:title" content="Niranjan C S | Filmmaker, Cinematographer &amp; Colorist">
+<meta property="og:description" content="Short films, music videos, brand reels and DaVinci Resolve color grading by Niranjan C S.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR-DOMAIN.com/">
+<meta property="og:image" content="https://YOUR-DOMAIN.com/img/Thumbnails/HS%20thumbnail%20.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Niranjan C S | Filmmaker, Cinematographer &amp; Colorist">
+<meta name="twitter:description" content="Short films, music videos, brand reels and DaVinci Resolve color grading by Niranjan C S.">
+<meta name="twitter:image" content="https://YOUR-DOMAIN.com/img/Thumbnails/HS%20thumbnail%20.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0C10'/%3E%3Cpath d='M6 13h20v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z' fill='%23E5A93C'/%3E%3Cpath d='M6.5 7.5l19-3 1 5.5-19 3z' fill='%23E5A93C' opacity='.75'/%3E%3Cpath d='M11 5.8l2.2 5.6M17 4.9l2.2 5.6' stroke='%230B0C10' stroke-width='2'/%3E%3C/svg%3E">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: { extend: {
+    colors: { cinema: { base: '#0B0C10', card: '#12141C', border: '#232734', accent: '#E5A93C', accentHover: '#f5be56', textMuted: '#9AA8BD' } },
+    fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Outfit', 'sans-serif'] }
+  } }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<style>
+body { font-family: 'Inter', sans-serif; background-color: #0B0C10; color: #F3F4F6; }
+h1, h2, h3, h4, .font-display { font-family: 'Outfit', sans-serif; }
+section[id] { scroll-margin-top: 5rem; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0B0C10; }
+::-webkit-scrollbar-thumb { background: #232734; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #E5A93C; }
+:focus-visible { outline: 2px solid #E5A93C; outline-offset: 2px; }
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offset: 0; }
+.image-compare-container { position: relative; overflow: hidden; user-select: none; touch-action: pan-y; }
+.image-compare-after { position: absolute; top: 0; left: 0; height: 100%; width: 50%; overflow: hidden; }
+.image-compare-after img { position: absolute; top: 0; left: 0; height: 100%; max-width: none; }
+.slider-handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background-color: #E5A93C; cursor: ew-resize; transform: translateX(-50%); z-index: 20; pointer-events: none; }
+.slider-button { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background-color: #E5A93C; color: #0B0C10; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 12px rgba(229, 169, 60, 0.6); }
+#compare-slider:focus-visible { outline-offset: 3px; }
+/* Portrait: B&W only where hover exists; touch screens always see colour */
+.vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.5) 100%); transition: opacity .7s; }
+@media (hover: hover) and (pointer: fine) {
+  .portrait { filter: grayscale(1); transition: filter .7s; }
+  .portrait-wrap:hover .portrait { filter: none; }
+  .portrait-wrap:hover .vignette { opacity: 0; }
+}
+.work-active { border-color: #E5A93C !important; box-shadow: 0 0 0 1px #E5A93C, 0 18px 50px -12px rgba(229,169,60,.4); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style>
 </head>
 <body class="bg-cinema-base text-gray-200 antialiased selection:bg-cinema-accent selection:text-black">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-cinema-accent focus:text-black">Skip to content</a>
 
-    <!-- NAVIGATION HEADER -->
-    <header class="fixed top-0 left-0 right-0 z-40 bg-cinema-base/85 backdrop-blur-md border-b border-cinema-border transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#about" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-lg bg-cinema-accent/10 border border-cinema-accent/30 flex items-center justify-center text-cinema-accent group-hover:bg-cinema-accent group-hover:text-black transition-all">
-                    <i data-lucide="clapperboard" class="w-5 h-5"></i>
-                </div>
-                <div>
-                    <span class="text-xl font-bold font-display tracking-tight text-white block">NIRANJAN C S</span>
-                    <span class="text-xs text-cinema-textMuted tracking-wider uppercase">Filmmaker</span>
-                </div>
+<!-- NAVIGATION HEADER -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-cinema-base/85 backdrop-blur-md border-b border-cinema-border">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <a href="#about" class="flex items-center gap-3 group">
+      <div class="w-10 h-10 rounded-lg bg-cinema-accent/10 border border-cinema-accent/30 flex items-center justify-center text-cinema-accent group-hover:bg-cinema-accent group-hover:text-black transition-all">
+        <i data-lucide="clapperboard" class="w-5 h-5"></i>
+      </div>
+      <div>
+        <span class="text-xl font-bold font-display tracking-tight text-white block">NIRANJAN C S</span>
+        <span class="text-xs text-cinema-textMuted tracking-wider uppercase">Filmmaker</span>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium" aria-label="Primary Navigation">
+      <a href="#about" class="text-gray-300 hover:text-cinema-accent transition-colors">About</a>
+      <!-- <a href="#services" class="text-gray-300 hover:text-cinema-accent transition-colors">Services</a> -->
+      <a href="#works" class="text-gray-300 hover:text-cinema-accent transition-colors">Works</a>
+      <a href="#color-grading" class="text-gray-300 hover:text-cinema-accent transition-colors">Color Suite</a>
+      <a href="#contact" class="px-4 py-2 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20">Get in Touch</a>
+    </nav>
+    <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden bg-cinema-card border-b border-cinema-border px-4 pt-2 pb-6 space-y-3">
+    <a href="#about" class="block py-2 text-cinema-accent font-semibold mobile-link">About</a>
+    <!-- <a href="#services" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Services</a> -->
+    <a href="#works" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Works</a>
+    <a href="#color-grading" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Color Suite</a>
+    <a href="#contact" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Get in Touch</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO / ABOUT -->
+<section id="about" class="relative pt-28 pb-16 md:pt-36 md:pb-24 border-b border-cinema-border/50 bg-gradient-to-b from-cinema-card/30 via-cinema-base to-cinema-base">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-cinema-card/80 border border-cinema-border rounded-3xl p-4 sm:p-10 shadow-2xl backdrop-blur-sm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+        <div class="lg:col-span-5 relative">
+          <div class="portrait-wrap relative rounded-2xl overflow-hidden border border-cinema-border">
+            <!-- Hero image stays eager (no lazy loading) -->
+            <img src="img/Profile Picture.jpg" alt="Niranjan C S, filmmaker and colorist" fetchpriority="high" decoding="async" class="portrait w-full aspect-[4/5] object-cover">
+            <div class="vignette pointer-events-none absolute inset-0"></div>
+            <div class="absolute bottom-2 inset-x-2 p-2 sm:bottom-4 sm:inset-x-4 sm:p-4 bg-black/85 backdrop-blur-md border border-cinema-border/80 rounded-lg sm:rounded-xl">
+              <div class="hidden sm:block text-[11px] uppercase tracking-wider text-cinema-textMuted font-mono mb-1">Core Specializations</div>
+              <p class="text-[11px] leading-tight sm:text-xs font-medium text-white flex flex-wrap gap-x-1 gap-y-0.5 sm:gap-1.5">
+                <span class="text-cinema-accent">Direction</span> •
+                <span class="text-white">Cinematography</span> •
+                <span class="text-cinema-accent">Color Grading</span> •
+                <span class="text-white">Editing</span> •
+                <span class="text-cinema-accent">Photography</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-400/30 text-emerald-300 text-xs font-medium">
+            <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span></span>
+            Available for Bookings
+          </span>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight font-display">
+            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cinema-accent via-amber-200 to-yellow-500">Niranjan C S</span>.
+          </h1>
+
+          <h2 class="text-lg font-medium text-cinema-textMuted leading-relaxed">
+            Filmmaker specializing in <span class="text-white font-semibold">Cinematography, Editing, Color Grading, and Technical Post-Production.</span> I craft visual narratives across short films, music videos, commercial reels, and photo essays.
+          </h2>
+
+          <p class="text-sm text-gray-300 leading-relaxed">
+            By combining creative direction with end-to-end DaVinci Resolve workflows, I maintain consistent visual intent from initial script breakdown and on-set lighting to final color and master delivery.</p>
+
+          <div class="pt-2 border-t border-cinema-border/60">
+            <div class="flex flex-wrap items-center gap-3 text-xs pt-4">
+              <span class="px-2.5 py-1 rounded bg-cinema-border text-cinema-accent font-mono">EDUCATION</span>
+              <!-- Replace [University Name] and [Graduation Year] -->
+              <span class="text-gray-200 font-medium">Bachelor of Visual Media &amp; Communication, [University Name], [Graduation Year]</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
+            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center gap-2 text-sm">
+              <i data-lucide="film" class="w-4 h-4"></i> Explore Full Works
             </a>
-
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium" aria-label="Primary Navigation">
-                <a href="#about" class="text-gray-300 hover:text-cinema-accent transition-colors">About</a>
-                <a href="#works" class="text-gray-300 hover:text-cinema-accent transition-colors">Works</a>
-                <a href="#color-grading" class="text-gray-300 hover:text-cinema-accent transition-colors">Color Suite</a>
-                <a href="#contact" class="px-4 py-2 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20">Get in Touch</a>
-            </nav>
-
-            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white focus:outline-none">
-                <i data-lucide="menu" class="w-6 h-6"></i>
+            <button type="button" id="showreel-btn" class="px-6 py-3 rounded-full border-2 border-cinema-accent text-cinema-accent font-semibold hover:bg-cinema-accent hover:text-black transition-colors flex items-center gap-2 text-sm">
+              <i data-lucide="play" class="w-4 h-4 fill-current"></i> Watch Showreel
             </button>
+            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center gap-2 text-sm border border-cinema-border">
+              <i data-lucide="mail" class="w-4 h-4"></i> Contact / Hire Me
+            </a>
+          </div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <div id="mobile-menu" class="hidden md:hidden bg-cinema-card border-b border-cinema-border px-4 pt-2 pb-6 space-y-3">
-            <a href="#about" class="block py-2 text-cinema-accent font-semibold mobile-link">About</a>
-            <a href="#works" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Works</a>
-            <a href="#color-grading" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Color Suite</a>
-            <a href="#contact" class="block py-2 text-gray-300 hover:text-cinema-accent transition-colors mobile-link">Get in Touch</a>
-        </div>
-    </header>
+<!-- HIDDEN: Gear & Pipeline (camera kit + post-production). Delete the comment markers to restore.
+<section id="gear" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <!-- HIDDEN: "Services & Post-Production Workflow". To restore it, delete the opening and closing comment markers around the block below (and the commented Services nav links in the header).
+  <div class="max-w-2xl mb-10">
+    <h2 class="text-3xl font-bold text-white font-display mb-2">Services &amp; Post-Production Workflow</h2>
+    <p class="text-cinema-textMuted text-sm">One person can carry a project from first frame to final master. Here is what I take on.</p>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <article class="bg-cinema-card border border-cinema-border rounded-xl p-6 hover:border-cinema-accent/50 transition-colors">
+      <div class="w-11 h-11 rounded-lg bg-cinema-accent/10 border border-cinema-accent/30 text-cinema-accent flex items-center justify-center mb-4"><i data-lucide="clapperboard" class="w-5 h-5"></i></div>
+      <h3 class="text-lg font-bold text-white mb-2">Direction &amp; Cinematography</h3>
+      <p class="text-sm text-gray-300 leading-relaxed">Concept, shot lists and on-set lighting for short films, music videos and brand films, shot on Sony A6600 and A6700 bodies.</p>
+    </article>
+    <article class="bg-cinema-card border border-cinema-border rounded-xl p-6 hover:border-cinema-accent/50 transition-colors">
+      <div class="w-11 h-11 rounded-lg bg-cinema-accent/10 border border-cinema-accent/30 text-cinema-accent flex items-center justify-center mb-4"><i data-lucide="palette" class="w-5 h-5"></i></div>
+      <h3 class="text-lg font-bold text-white mb-2">DaVinci Resolve Color Grading</h3>
+      <p class="text-sm text-gray-300 leading-relaxed">Remote grading with Frame.io review, custom LUTs and show print emulation such as Kodak 2383, delivered in Rec.709 Gamma 2.4.</p>
+    </article>
+    <article class="bg-cinema-card border border-cinema-border rounded-xl p-6 hover:border-cinema-accent/50 transition-colors">
+      <div class="w-11 h-11 rounded-lg bg-cinema-accent/10 border border-cinema-accent/30 text-cinema-accent flex items-center justify-center mb-4"><i data-lucide="scissors" class="w-5 h-5"></i></div>
+      <h3 class="text-lg font-bold text-white mb-2">Narrative &amp; Commercial Editing</h3>
+      <p class="text-sm text-gray-300 leading-relaxed">Story-first cuts for short films, music videos and brand reels in Premiere Pro, with motion and finishing in After Effects.</p>
+    </article>
+    <article class="bg-cinema-card border border-cinema-border rounded-xl p-6 hover:border-cinema-accent/50 transition-colors">
+      <div class="w-11 h-11 rounded-lg bg-cinema-accent/10 border border-cinema-accent/30 text-cinema-accent flex items-center justify-center mb-4"><i data-lucide="camera" class="w-5 h-5"></i></div>
+      <h3 class="text-lg font-bold text-white mb-2">Editorial &amp; Portrait Photography</h3>
+      <p class="text-sm text-gray-300 leading-relaxed">Portrait and editorial series shot on a 50mm f/1.8 and graded with film-emulation looks.</p>
+    </article>
+  </div>
+  END HIDDEN -- >
 
-    <!-- HERO / ABOUT -->
-    <section id="about" class="relative pt-28 pb-16 md:pt-36 md:pb-24 border-b border-cinema-border/50 bg-gradient-to-b from-cinema-card/30 via-cinema-base to-cinema-base">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8">
+    <div>
+      <h3 class="text-xs uppercase tracking-wider text-cinema-accent font-mono mb-3">Camera Kit (Owned)</h3>
+      <ul class="text-sm text-gray-200 space-y-1.5">
+        <li>Sony A6600</li><li>Sony A6700</li><li>Sony 50mm f/1.8</li><li>Tamron 17-35mm f/2.8</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-xs uppercase tracking-wider text-cinema-accent font-mono mb-3">Post-Production</h3>
+      <ul class="text-sm text-gray-200 space-y-1.5">
+        <li>DaVinci Resolve Studio</li><li>Premiere Pro</li><li>After Effects</li>
+      </ul>
+    </div>
+  </div>
+</section>
+-->
 
-            <div class="bg-cinema-card/80 border border-cinema-border rounded-3xl p-4 sm:p-10 shadow-2xl backdrop-blur-sm">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-
-                    <div class="lg:col-span-5 relative">
-                        <div class="relative rounded-2xl overflow-hidden border border-cinema-border group">
-                            <img src="img/Profile Picture.jpg" alt="Niranjan C S — Filmmaker and Colorist" class="w-full aspect-[4/5] object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
-
-                            <div class="absolute bottom-2 inset-x-2 p-2 sm:bottom-4 sm:inset-x-4 sm:p-4 bg-black/85 backdrop-blur-md border border-cinema-border/80 rounded-lg sm:rounded-xl">
-                                <div class="hidden sm:block text-[11px] uppercase tracking-wider text-cinema-textMuted font-mono mb-1">Core Specializations</div>
-                                <p class="text-[10px] leading-tight sm:text-xs font-medium text-white flex flex-wrap gap-x-1 gap-y-0.5 sm:gap-1.5">
-                                    <span class="text-cinema-accent">Direction</span> •
-                                    <span class="text-white">Cinematography</span> •
-                                    <span class="text-cinema-accent">Color Grading</span> •
-                                    <span class="text-white">Editing</span> •
-                                    <span class="text-cinema-accent">Photography</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-7 space-y-6">
-                        <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight font-display">
-                            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cinema-accent via-amber-200 to-yellow-500">Niranjan C S</span>.
-                        </h1>
-
-                        <h2 class="text-lg font-medium text-cinema-textMuted leading-relaxed">
-                            Filmmaker specializing in <span class="text-white font-semibold">Cinematography, Editing, Color Grading, and Technical Post-Production.</span> I craft visual narratives across short films, music videos, commercial reels, and photo essays.
-                        </h2>
-
-                        <p class="text-sm text-gray-300 leading-relaxed">
-                            By combining creative direction with end-to-end DaVinci Resolve workflows, I maintain consistent visual intent from initial script breakdown and on-set lighting to final color and master delivery.
-                        </p>
-
-                        <div class="space-y-4 pt-2 border-t border-cinema-border/60">
-                            <div class="flex flex-wrap items-center gap-3 text-xs">
-                                <span class="px-2.5 py-1 rounded bg-cinema-border text-cinema-accent font-mono">EDUCATION</span>
-                                <span class="text-gray-200 font-medium">Bachelor of Visual Media &amp; Communication</span>
-                            </div>
-                        </div>
-
-                        <div class="flex flex-wrap items-center gap-4 pt-4">
-                            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center gap-2 text-sm">
-                                <i data-lucide="film" class="w-4 h-4"></i> Explore Full Works
-                            </a>
-                            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center gap-2 text-sm border border-cinema-border">
-                                <i data-lucide="mail" class="w-4 h-4"></i> Contact / Hire Me
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- WORKS -->
-    <section id="works" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col items-center text-center md:flex-row md:items-end md:text-left justify-between mb-8 sm:mb-12 gap-5 sm:gap-6">
-            <div>
-                <h2 class="text-3xl font-bold text-white font-display mb-2">Featured Projects</h2>
-                <p class="text-cinema-textMuted text-sm">Select the center card to watch the full film, browse photo sets, and inspect camera specs.</p>
-            </div>
-
-            <div class="flex flex-wrap justify-center gap-1.5 sm:gap-2 bg-cinema-card p-1.5 rounded-xl border border-cinema-border max-w-full">
-                <button type="button" class="filter-btn active px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold transition-all bg-cinema-accent text-black" data-filter="all">All Works</button>
-                <button type="button" class="filter-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold text-cinema-textMuted hover:text-white transition-all" data-filter="Direction">Direction</button>
-                <button type="button" class="filter-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold text-cinema-textMuted hover:text-white transition-all" data-filter="Cinematography">Cinematography</button>
-                <button type="button" class="filter-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold text-cinema-textMuted hover:text-white transition-all" data-filter="Reels">Reels</button>
-                <button type="button" class="filter-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold text-cinema-textMuted hover:text-white transition-all" data-filter="Photography">Photography</button>
-            </div>
-        </div>
-
-        <div id="works-carousel" class="relative">
-            <!-- Edge fades prevent hard visual clipping on outer 3D cards -->
-            <div class="pointer-events-none hidden sm:block absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-cinema-base to-transparent z-20"></div>
-            <div class="pointer-events-none hidden sm:block absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-cinema-base to-transparent z-20"></div>
-
-            <div id="works-stage" tabindex="0" class="relative overflow-hidden outline-none" style="height:440px;">
-                <div id="projects-grid" class="absolute inset-0" style="perspective:1200px;"></div>
-
-                <button type="button" id="works-prev" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Previous project">
-                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                </button>
-                <button type="button" id="works-next" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Next project">
-                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                </button>
-            </div>
-
-            <p id="works-empty" class="hidden text-center text-sm text-cinema-textMuted py-16">No works in this category yet.</p>
-
-            <div class="mt-6 flex flex-col items-center gap-2.5">
-                <div id="works-dots" class="flex items-center gap-2"></div>
-                <div class="flex items-center gap-3 text-xs font-mono text-cinema-textMuted">
-                    <span id="works-counter"></span>
-                    <span class="sm:hidden text-cinema-accent/90">• Tap center card to open</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- COLOR GRADING SUITE -->
-    <section id="color-grading" class="py-20 bg-cinema-card/50 border-y border-cinema-border">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cinema-accent/10 text-cinema-accent text-xs font-medium mb-3">
-                    <i data-lucide="sliders" class="w-3.5 h-3.5"></i>
-                    Color Suite Breakdown
-                </div>
-                <h2 class="text-3xl font-bold text-white font-display mb-4">Interactive Color Grading Suite</h2>
-                <p class="text-cinema-textMuted text-sm">
-                    Drag the slider horizontally to compare flat LOG/HLG camera footage against the final graded look created in DaVinci Resolve.
-                </p>
-            </div>
-
-            <div class="max-w-4xl mx-auto bg-cinema-card border border-cinema-border rounded-2xl p-3 shadow-2xl">
-
-                <div id="compare-slider" class="image-compare-container rounded-xl aspect-video w-full cursor-ew-resize bg-black">
-
-                    <img id="compare-before-img" src="img/Colorgrade/E2.jpg" alt="Flat LOG footage before color grading" class="w-full h-full object-contain">
-                    <div id="before-label" class="absolute top-1.5 right-1.5 sm:top-4 sm:right-4 bg-black/75 backdrop-blur-md px-1.5 py-0.5 sm:px-3 sm:py-1 rounded text-[9px] sm:text-xs font-mono z-10 border border-white/10 text-white">
-                        S-Log3
-                    </div>
-
-                    <div class="image-compare-after" id="compare-after-layer">
-                        <img id="compare-after-img" src="img/Colorgrade/E1.jpg" alt="Final color graded footage" class="w-full h-full object-contain">
-                        <div class="absolute top-1.5 left-1.5 sm:top-4 sm:left-4 bg-cinema-accent/90 backdrop-blur-md px-1.5 py-0.5 sm:px-3 sm:py-1 rounded text-[9px] sm:text-xs text-black font-semibold font-mono z-10">
-                            Film Look (Graded)
-                        </div>
-                    </div>
-
-                    <div class="slider-handle" id="slider-handle">
-                        <div class="slider-button">
-                            <i data-lucide="chevrons-left-right" class="w-4 h-4"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="mt-4 flex flex-wrap justify-between items-center px-2 py-2 text-xs text-cinema-textMuted border-t border-cinema-border/50">
-                    <span>Scene Selection:</span>
-                    <div class="flex gap-2 mt-2 sm:mt-0 flex-wrap">
-                        <button type="button" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-accent text-black font-medium transition-all" data-before="img/Colorgrade/E2.jpg" data-after="img/Colorgrade/E1.jpg" data-before-label="S-Log3">Scene A</button>
-                        <button type="button" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/D2.jpg" data-after="img/Colorgrade/D1.jpg" data-before-label="HLG3">Scene B</button>
-                        <button type="button" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/C2.jpg" data-after="img/Colorgrade/C1.jpg" data-before-label="HLG3">Scene C</button>
-                        <button type="button" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/B2.jpg" data-after="img/Colorgrade/B1.jpg" data-before-label="HLG3">Scene D</button>
-                        <button type="button" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/A2.jpg" data-after="img/Colorgrade/A1.jpg" data-before-label="HLG3">Scene E</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="py-20 bg-cinema-card/40 border-t border-cinema-border">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl font-bold text-white font-display mb-4">Let's Collaborate on Your Next Film</h2>
-            <p class="text-cinema-textMuted text-sm max-w-xl mx-auto mb-10">
-                Available for directing, cinematography gigs, short film editing, and DaVinci Resolve color grading projects.
-            </p>
-
-            <form id="contact-form" class="space-y-4 text-left max-w-xl mx-auto bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8 shadow-xl">
-                <!-- Spam trap: real visitors never see or fill this -->
-                <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                        <label for="contact-name" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Your Name</label>
-                        <input id="contact-name" type="text" name="name" required class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-cinema-accent transition-colors" placeholder="Jane Doe">
-                    </div>
-                    <div>
-                        <label for="contact-email" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Your Email</label>
-                        <input id="contact-email" type="email" name="email" required class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-cinema-accent transition-colors" placeholder="jane@example.com">
-                    </div>
-                </div>
-                <div>
-                    <label for="contact-inquiry" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Inquiry Type</label>
-                    <select id="contact-inquiry" name="inquiry_type" class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-cinema-accent transition-colors">
-                        <option>Full Short Film Collaboration</option>
-                        <option>Color Grading Project</option>
-                        <option>Cinematography / DP Gigs</option>
-                        <option>Editing &amp; Post-Production</option>
-                        <option>Commercial Reel / Music Video</option>
-                        <option>Photography Session</option>
-                        <option>Other Works</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="contact-message" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Project Details</label>
-                    <textarea id="contact-message" name="message" rows="4" required class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-cinema-accent transition-colors" placeholder="Tell me about the project timeline, logline, deliverables, or requirements..."></textarea>
-                </div>
-                <button type="submit" id="contact-submit" class="w-full py-3.5 bg-cinema-accent text-black font-semibold rounded-lg hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center justify-center gap-2">
-                    <i data-lucide="send" class="w-4 h-4"></i> Send Project Message
-                </button>
-            </form>
-
-            <div class="flex justify-center gap-6 mt-12 pt-8 border-t border-cinema-border/40 text-cinema-textMuted">
-                <!-- Replace with your exact Vimeo handle if different -->
-                <a href="https://vimeo.com/niranjancs" target="_blank" rel="noopener noreferrer" class="hover:text-cinema-accent transition-colors flex items-center gap-2 text-xs"><i data-lucide="video" class="w-4 h-4"></i> Vimeo</a>
-                <a href="https://www.instagram.com/niranjandrafts/" target="_blank" rel="noopener noreferrer" class="hover:text-cinema-accent transition-colors flex items-center gap-2 text-xs"><i data-lucide="instagram" class="w-4 h-4"></i> Instagram</a>
-                <a href="https://www.youtube.com/@nxjnnnnnn" target="_blank" rel="noopener noreferrer" class="hover:text-cinema-accent transition-colors flex items-center gap-2 text-xs"><i data-lucide="youtube" class="w-4 h-4"></i> YouTube</a>
-            </div>
-        </div>
-    </section>
-
-    <footer class="py-6 border-t border-cinema-border text-center text-xs text-cinema-textMuted">
-        <p>&copy; 2026 Niranjan C S. Portfolio.</p>
-    </footer>
-
-    <!-- PROJECT MODAL -->
-    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-lg overflow-y-auto p-0 sm:p-6 md:p-10 transition-opacity duration-300">
-        <div class="max-w-5xl mx-auto bg-cinema-card border border-cinema-border rounded-none sm:rounded-2xl overflow-hidden shadow-2xl relative my-0 sm:my-8 min-h-full sm:min-h-0">
-            <button id="modal-close-btn" type="button" aria-label="Close project modal" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 w-10 h-10 rounded-full bg-black/80 border border-cinema-border text-gray-300 hover:text-black hover:bg-cinema-accent flex items-center justify-center transition-all shadow-lg">
-                <i data-lucide="x" class="w-5 h-5"></i>
-            </button>
-
-            <div id="modal-player-container" class="w-full aspect-video bg-black relative flex items-center justify-center"></div>
-
-            <div class="p-4 sm:p-8 space-y-4 sm:space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-2 sm:gap-4 border-b border-cinema-border pb-3 sm:pb-4">
-                    <div>
-                        <div id="modal-tags" class="flex flex-wrap gap-1.5 sm:gap-2 mb-1.5 sm:mb-2"></div>
-                        <h2 id="modal-title" class="text-lg sm:text-3xl font-bold text-white font-display leading-tight"></h2>
-                    </div>
-                    <div class="flex gap-3 sm:block sm:text-right">
-                        <span id="modal-year" class="text-[10px] sm:text-xs text-cinema-textMuted sm:block font-mono"></span>
-                        <span id="modal-runtime" class="text-[10px] sm:text-xs text-cinema-accent font-semibold"></span>
-                    </div>
-                </div>
-
-                <div id="modal-synopsis-section">
-                    <h4 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono mb-2">Synopsis &amp; Director's Statement</h4>
-                    <p id="modal-description" class="text-sm text-gray-300 leading-relaxed"></p>
-                </div>
-
-                <div id="modal-specs-section" class="bg-cinema-base/80 border border-cinema-border rounded-xl p-3 sm:p-4">
-                    <h4 class="text-[10px] sm:text-xs uppercase tracking-wider text-cinema-accent font-mono mb-2 sm:mb-3">Technical Film Specs</h4>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1.5 md:gap-4 text-[11px] sm:text-xs">
-                        <div class="flex justify-between gap-3 md:block">
-                            <span class="text-cinema-textMuted shrink-0 md:block">Camera System</span>
-                            <span id="spec-camera" class="font-medium text-white text-right md:text-left"></span>
-                        </div>
-                        <div class="flex justify-between gap-3 md:block">
-                            <span class="text-cinema-textMuted shrink-0 md:block">Lenses</span>
-                            <span id="spec-lens" class="font-medium text-white text-right md:text-left"></span>
-                        </div>
-                        <div class="flex justify-between gap-3 md:block">
-                            <span class="text-cinema-textMuted shrink-0 md:block">Aspect Ratio</span>
-                            <span id="spec-aspect" class="font-medium text-white text-right md:text-left"></span>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="modal-stills-section">
-                    <h4 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono mb-3">Production Stills</h4>
-                    <div id="modal-stills" class="grid grid-cols-3 gap-2 max-w-md"></div>
-                </div>
-            </div>
-        </div>
+<!-- WORKS -->
+<section id="works" class="py-20 border-t border-cinema-border/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center md:text-left mb-8">
+      <h2 class="text-3xl font-bold text-white font-display mb-2">Featured Projects</h2>
+      <p class="text-cinema-textMuted text-sm">Select the highlighted card to watch the film, browse photo sets and inspect camera specs.</p>
     </div>
 
-    <!-- TOAST -->
-    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden bg-cinema-accent text-black font-semibold px-5 py-3 rounded-xl shadow-2xl items-center gap-3">
-        <i data-lucide="check-circle" class="w-5 h-5"></i>
-        <span id="toast-text">Thank you! Your project inquiry has been sent.</span>
+    <div class="flex flex-col lg:flex-row items-center lg:justify-between gap-4 mb-8">
+      <div id="filter-bar" role="group" aria-label="Filter projects by category" class="flex flex-wrap justify-center gap-1.5 sm:gap-2 bg-cinema-card p-1.5 rounded-xl border border-cinema-border max-w-full"></div>
+      <!-- HIDDEN: Carousel/Grid view toggle. Delete these comment markers to bring Grid View back.
+      <div role="group" aria-label="Choose view" class="flex gap-1 bg-cinema-card p-1.5 rounded-xl border border-cinema-border shrink-0">
+        <button type="button" id="view-carousel" aria-pressed="true" class="view-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5"><i data-lucide="gallery-horizontal" class="w-4 h-4"></i> Carousel View</button>
+        <button type="button" id="view-grid" aria-pressed="false" class="view-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5"><i data-lucide="layout-grid" class="w-4 h-4"></i> Grid View</button>
+      </div>
+      -->
     </div>
 
-    <script>
-        const projects = [
-            {
-                id: 1,
-                title: "Battle of Dukes",
-                category: ["Direction", "Cinematography", "Color Grading", "Editing", "Sound Design"],
-                thumbnail: "img/Thumbnails/BOD thumbnail .jpg",
-                videoUrl: "https://www.youtube.com/embed/WXBUvi4ZOjU",
-                runtime: "5 mins 54 secs",
-                year: "2026",
-                logline: "An underdog fighter wins a brutal match by turning his memories of childhood bullying into fuel for his victory.",
-                description: "Directed and filmed for my 2nd-year college project. Shot entirely on campus on a tight budget, focusing on realistic low-light nuances and emotional pacing.",
-                specs: {
-                    camera: "Sony A7M4 | Sony A7S3",
-                    lens: "Sony 50mm F1.8 FE | Sigma 24mm F1.4 DGDN",
-                    aspect: "2.35:1 CinemaScope"
-                },
-                stills: [
-                    "img/Stills/BODs1.jpeg",
-                    "img/Stills/BODs2.jpeg",
-                    "img/Stills/BODs3.jpg"
-                ]
-            },
-            {
-                id: 2,
-                title: "Hridyam Sarees Ad Film",
-                category: ["Cinematography", "Editing", "Color Grading"],
-                thumbnail: "img/Thumbnails/HS thumbnail .jpg",
-                videoUrl: "https://www.youtube.com/embed/Os4gP5cCJyQ",
-                runtime: "02 mins 06 secs",
-                year: "2026",
-                logline: "Sarees are more than just fabric; they are stories woven with love, memories, and emotions.",
-                description: "Sarees are more than just fabric; they are stories woven with love, memories, and emotions. Every thread holds a piece of our heart, keeping cherished moments and loved ones close, generation after generation.",
-                specs: {
-                    camera: "Sony a6700",
-                    lens: "Sony 50mm F1.8 FE | Sony 24mm F1.4",
-                    aspect: "1.90:1 Academy"
-                },
-                stills: []
-            },
-            {
-                id: 3,
-                title: "Aldren",
-                category: ["Photography"],
-                thumbnail: "img/Aldren/AL1.jpg",
-                videoUrl: "",
-                photos: [
-                    "img/Aldren/AL1.jpg",
-                    "img/Aldren/AL2.jpg",
-                    "img/Aldren/AL3.jpg",
-                    "img/Aldren/AL4.jpg",
-                    "img/Aldren/AL5.jpg",
-                    "img/Aldren/AL6.jpg"
-                ],
-                runtime: "Photo Series",
-                year: "2026",
-                logline: "A high-contrast portrait photo series.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8",
-                    aspect: "3:2 Original Frame"
-                },
-                stills: []
-            },
-            {
-                id: 4,
-                title: "Diya",
-                category: ["Photography"],
-                thumbnail: "img/Diya1/C2.jpg",
-                videoUrl: "",
-                photos: [
-                    "img/Diya1/C2.jpg",
-                    "img/Diya1/C1.jpg",
-                    "img/Diya1/C3.jpg",
-                    "img/Diya1/C4.jpg",
-                    "img/Diya1/C5.jpg",
-                    "img/Diya1/C6.jpg"
-                ],
-                runtime: "Photo Series",
-                year: "2026",
-                logline: "A cinematic portrait photo series.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8",
-                    aspect: "2.35:1 Anamorphic Frame"
-                },
-                stills: []
-            },
-            {
-                id: 5,
-                title: "Thedathe Music Video",
-                category: ["Direction", "Cinematography", "Color Grading", "Editing"],
-                thumbnail: "img/Thumbnails/Thedathe.jpg",
-                videoUrl: "https://www.youtube.com/embed/L6NwVD3A6_4",
-                runtime: "3 mins 53 secs",
-                year: "2025",
-                logline: "A Malayalam music video by Siddharth Ranjit about finding love in unexpected moments.",
-                description: "Thedathe is a Malayalam song by Siddharth Ranjit that speaks volumes about finding love in the most unexpected moments. You don’t have to search for love—just hope that it finds you.",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8 FE | Tamron 17-35mm F2.8",
-                    aspect: "4:3"
-                },
-                stills: []
-            },
-            {
-                id: 6,
-                title: "Saree Reel for Mayura Designs",
-                category: ["Reels"],
-                thumbnail: "img/Reel/R5.jpg",
-                videoUrl: "https://player.vimeo.com/video/1242369371",
-                runtime: "35 secs",
-                year: "2026",
-                logline: "Commercial fashion reel crafted for Mayura Designs.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8 FE",
-                    aspect: "2.35:1"
-                },
-                stills: []
-            },
-            {
-                id: 7,
-                title: "Syndrone Polo Shirt Reel",
-                category: ["Reels"],
-                thumbnail: "img/Reel/R1.jpg",
-                videoUrl: "https://player.vimeo.com/video/1237680103",
-                runtime: "20 secs",
-                year: "2026",
-                logline: "Brand collaboration reel for Syndrone Clothing.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8 FE",
-                    aspect: "4:3"
-                },
-                stills: []
-            },
-            {
-                id: 8,
-                title: "Arsha",
-                category: ["Photography"],
-                thumbnail: "img/Arsha1/Ar1.jpeg",
-                videoUrl: "",
-                photos: [
-                    "img/Arsha1/Ar1.jpeg",
-                    "img/Arsha1/Ar3.jpeg",
-                    "img/Arsha1/Ar2.jpeg",
-                    "img/Arsha1/Ar4.jpeg",
-                    "img/Arsha1/Ar6.jpeg",
-                    "img/Arsha1/Ar5.jpeg"
-                ],
-                runtime: "Photo Series",
-                year: "2025",
-                logline: "Kodak film-emulation portrait series.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8",
-                    aspect: "3:2 Original Frame"
-                },
-                stills: []
-            },
-            {
-                id: 9,
-                title: "Chandra from DC Reimagined",
-                category: ["Reels"],
-                thumbnail: "img/Reel/R3.jpg",
-                videoUrl: "https://player.vimeo.com/video/1242359107",
-                runtime: "30 secs",
-                year: "2026",
-                logline: "Stylized visual reimagining inspired by Chandra from DC.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8 FE",
-                    aspect: "2.35:1"
-                },
-                stills: []
-            },
-            {
-                id: 10,
-                title: "GoodFellas",
-                category: ["Reels"],
-                thumbnail: "img/Reel/R2.jpg",
-                videoUrl: "https://player.vimeo.com/video/1237848956",
-                runtime: "39 secs",
-                year: "2026",
-                logline: "Visual homage and pacing study inspired by classic crime cinema.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8 FE | Tamron 17-35mm F2.8",
-                    aspect: "4:3"
-                },
-                stills: []
-            },
-            {
-                id: 11,
-                title: "Lokah Recreation",
-                category: ["Reels"],
-                thumbnail: "img/Reel/R4.jpg",
-                videoUrl: "https://player.vimeo.com/video/1242365884",
-                runtime: "31 secs",
-                year: "2025",
-                logline: "Visual recreation of the Lokah world and atmosphere.",
-                description: "",
-                specs: {
-                    camera: "Sony A6600",
-                    lens: "Sony 50mm F1.8 FE",
-                    aspect: "2.35:1"
-                },
-                stills: []
-            }
-        ];
-
-        const projectsGrid = document.getElementById('projects-grid');
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const modal = document.getElementById('project-modal');
-        const modalCloseBtn = document.getElementById('modal-close-btn');
-
-        // ---------- 3D WORKS CAROUSEL ----------
-        const worksStage = document.getElementById('works-stage');
-        const worksDots = document.getElementById('works-dots');
-        const worksCounter = document.getElementById('works-counter');
-        const worksEmpty = document.getElementById('works-empty');
-        const worksPrev = document.getElementById('works-prev');
-        const worksNext = document.getElementById('works-next');
-
-        let worksIndex = 0;
-        let currentList = [];
-
-        function renderProjects(filter = 'all') {
-            projectsGrid.innerHTML = '';
-
-            currentList = filter === 'all'
-                ? projects
-                : projects.filter(p => p.category.includes(filter));
-
-            worksIndex = 0;
-            worksEmpty.classList.toggle('hidden', currentList.length > 0);
-
-            currentList.forEach((project, i) => {
-                const card = document.createElement('div');
-                card.className = "absolute top-0 left-1/2 w-[78%] sm:w-[62%] md:w-[48%] lg:w-[34%] max-w-md group bg-cinema-card border border-cinema-border rounded-xl overflow-hidden hover:border-cinema-accent/50 cursor-pointer flex flex-col transition-all duration-500 ease-out";
-                card.addEventListener('click', () => {
-                    if (i === worksIndex) openModal(project);
-                    else goToWork(i);
-                });
-
-                const categoryTags = project.category.map(cat =>
-                    `<span class="px-2 py-0.5 text-[10px] uppercase font-semibold tracking-wider rounded bg-black/70 border border-white/10 text-cinema-accent">${cat}</span>`
-                ).join('');
-
-                const hasVideo = Boolean(project.videoUrl);
-
-                card.innerHTML = `
-                    <div class="relative aspect-video overflow-hidden bg-black">
-                        <img src="${project.thumbnail}" alt="${project.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
-                        <div class="absolute top-3 left-3 flex flex-wrap gap-1">${categoryTags}</div>
-                        <div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-[11px] font-mono text-cinema-textMuted">${project.runtime}</div>
-                        ${hasVideo ? `
-                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
-                            <div class="w-12 h-12 rounded-full bg-cinema-accent text-black flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
-                                <i data-lucide="play" class="w-5 h-5 fill-current ml-0.5"></i>
-                            </div>
-                        </div>` : ''}
-                    </div>
-                    <div class="p-5 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="text-xs text-cinema-textMuted font-mono mb-1">${project.year}</div>
-                            <h3 class="text-lg font-bold text-white font-display group-hover:text-cinema-accent transition-colors">${project.title}</h3>
-                            <p class="text-xs text-cinema-textMuted mt-2 line-clamp-2">${project.logline}</p>
-                        </div>
-                        <div class="mt-4 pt-3 border-t border-cinema-border/50 flex items-center justify-between text-xs text-cinema-accent font-medium">
-                            <span>View Full Project Specs</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
-                        </div>
-                    </div>
-                `;
-                projectsGrid.appendChild(card);
-            });
-
-            worksDots.innerHTML = currentList.map((p, i) =>
-                `<button type="button" class="works-dot h-2 rounded-full transition-all duration-300 bg-white/30 hover:bg-white/60 w-2" data-index="${i}" aria-label="Show ${p.title}"></button>`
-            ).join('');
-
-            lucide.createIcons();
-            layoutWorks();
-        }
-
-        function layoutWorks() {
-            const cards = Array.from(projectsGrid.children);
-            if (!cards.length) {
-                worksStage.style.height = '0px';
-                worksCounter.textContent = '';
-                return;
-            }
-
-            cards.forEach(c => { c.style.height = 'auto'; });
-            const maxH = Math.max(...cards.map(c => c.offsetHeight));
-            cards.forEach(c => { c.style.height = maxH + 'px'; c.style.top = '30px'; });
-            worksStage.style.height = (maxH + 60) + 'px';
-
-            const step = cards[0].offsetWidth * 0.6;
-
-            cards.forEach((card, i) => {
-                const o = i - worksIndex;
-                const abs = Math.abs(o);
-                const sign = Math.sign(o);
-
-                const tx = abs === 0 ? 0 : sign * (step + (abs - 1) * step * 0.55);
-                const rotate = sign * 40;
-                const depth = -abs * 140;
-                const scale = Math.max(0.7, 1 - abs * 0.1);
-                const opacity = abs === 0 ? 1 : abs === 1 ? 0.75 : abs === 2 ? 0.35 : 0;
-
-                card.style.transform = `translateX(calc(-50% + ${tx}px)) translateZ(${depth}px) rotateY(${rotate}deg) scale(${scale})`;
-                card.style.opacity = opacity;
-                card.style.zIndex = 10 - abs;
-                card.style.pointerEvents = abs > 2 ? 'none' : 'auto';
-                card.style.filter = abs === 0 ? 'none' : 'brightness(0.65)';
-            });
-
-            worksDots.querySelectorAll('.works-dot').forEach((dot, i) => {
-                const active = i === worksIndex;
-                dot.classList.toggle('w-7', active);
-                dot.classList.toggle('bg-cinema-accent', active);
-                dot.classList.toggle('w-2', !active);
-                dot.classList.toggle('bg-white/30', !active);
-            });
-
-            worksCounter.textContent = `${String(worksIndex + 1).padStart(2, '0')} / ${String(cards.length).padStart(2, '0')}`;
-            worksPrev.style.opacity = worksIndex === 0 ? '0.35' : '1';
-            worksNext.style.opacity = worksIndex === cards.length - 1 ? '0.35' : '1';
-        }
-
-        function goToWork(index) {
-            if (!currentList.length) return;
-            worksIndex = Math.max(0, Math.min(currentList.length - 1, index));
-            layoutWorks();
-        }
-
-        worksPrev.addEventListener('click', () => goToWork(worksIndex - 1));
-        worksNext.addEventListener('click', () => goToWork(worksIndex + 1));
-        worksDots.addEventListener('click', (e) => {
-            const dot = e.target.closest('.works-dot');
-            if (dot) goToWork(Number(dot.dataset.index));
-        });
-
-        worksStage.addEventListener('keydown', (e) => {
-            if (e.key === 'ArrowLeft') { e.preventDefault(); goToWork(worksIndex - 1); }
-            if (e.key === 'ArrowRight') { e.preventDefault(); goToWork(worksIndex + 1); }
-        });
-
-        let worksTouchX = null;
-        worksStage.addEventListener('touchstart', (e) => { worksTouchX = e.touches[0].clientX; }, { passive: true });
-        worksStage.addEventListener('touchend', (e) => {
-            if (worksTouchX === null) return;
-            const diff = e.changedTouches[0].clientX - worksTouchX;
-            if (Math.abs(diff) > 50) goToWork(worksIndex + (diff < 0 ? 1 : -1));
-            worksTouchX = null;
-        });
-
-        window.addEventListener('resize', layoutWorks);
-        if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutWorks);
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterBtns.forEach(b => {
-                    b.classList.remove('bg-cinema-accent', 'text-black');
-                    b.classList.add('text-cinema-textMuted');
-                });
-                btn.classList.add('bg-cinema-accent', 'text-black');
-                btn.classList.remove('text-cinema-textMuted');
-                renderProjects(btn.dataset.filter);
-            });
-        });
-
-        // ---------- PHOTO CAROUSEL ----------
-        let carouselIndex = 0;
-        let carouselCount = 0;
-
-        function buildCarousel(photos, title) {
-            const slides = photos.map((src, i) => `
-                <div class="w-full h-full shrink-0 flex items-center justify-center bg-black">
-                    <img src="${src}" alt="${title} - photo ${i + 1}" class="max-w-full max-h-full object-contain" draggable="false">
-                </div>`).join('');
-
-            const dots = photos.map((_, i) => `
-                <button type="button" class="carousel-dot h-2 rounded-full transition-all duration-300 bg-white/40 hover:bg-white/70 w-2" data-index="${i}" aria-label="Go to photo ${i + 1}"></button>`).join('');
-
-            return `
-                <div id="photo-carousel" class="relative w-full h-full overflow-hidden select-none">
-                    <div id="carousel-track" class="flex h-full transition-transform duration-500 ease-out">${slides}</div>
-
-                    <button type="button" id="carousel-prev" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/60 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Previous photo">
-                        <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                    </button>
-                    <button type="button" id="carousel-next" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/60 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Next photo">
-                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                    </button>
-
-                    <div id="carousel-counter" class="absolute top-4 left-4 z-10 bg-black/70 px-3 py-1 rounded text-xs font-mono text-cinema-textMuted border border-white/10"></div>
-
-                    <div class="absolute bottom-4 inset-x-0 z-10 flex justify-center items-center gap-2">${dots}</div>
-                </div>`;
-        }
-
-        function goToSlide(index) {
-            if (!carouselCount) return;
-            carouselIndex = (index + carouselCount) % carouselCount;
-            document.getElementById('carousel-track').style.transform = `translateX(-${carouselIndex * 100}%)`;
-            document.getElementById('carousel-counter').textContent = `${carouselIndex + 1} / ${carouselCount}`;
-
-            document.querySelectorAll('.carousel-dot').forEach((dot, i) => {
-                const active = i === carouselIndex;
-                dot.classList.toggle('w-6', active);
-                dot.classList.toggle('bg-cinema-accent', active);
-                dot.classList.toggle('w-2', !active);
-                dot.classList.toggle('bg-white/40', !active);
-            });
-        }
-
-        function initCarousel(count) {
-            carouselCount = count;
-            const root = document.getElementById('photo-carousel');
-
-            document.getElementById('carousel-prev').addEventListener('click', () => goToSlide(carouselIndex - 1));
-            document.getElementById('carousel-next').addEventListener('click', () => goToSlide(carouselIndex + 1));
-            root.querySelectorAll('.carousel-dot').forEach(dot => {
-                dot.addEventListener('click', () => goToSlide(Number(dot.dataset.index)));
-            });
-
-            let startX = null;
-            root.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
-            root.addEventListener('touchend', e => {
-                if (startX === null) return;
-                const diff = e.changedTouches[0].clientX - startX;
-                if (Math.abs(diff) > 50) goToSlide(carouselIndex + (diff < 0 ? 1 : -1));
-                startX = null;
-            });
-
-            goToSlide(0);
-        }
-
-        document.addEventListener('keydown', (e) => {
-            if (!carouselCount) return;
-            if (e.key === 'ArrowLeft') goToSlide(carouselIndex - 1);
-            if (e.key === 'ArrowRight') goToSlide(carouselIndex + 1);
-        });
-
-        function toEmbedUrl(url) {
-            if (!url) return url;
-            let m = url.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/([a-z0-9]+))?/i);
-            if (m) return `https://player.vimeo.com/video/${m[1]}` + (m[2] ? `?h=${m[2]}` : '');
-            m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/);
-            if (m) return `https://www.youtube.com/embed/${m[1]}`;
-            return url;
-        }
-
-        function openModal(project) {
-            const playerContainer = document.getElementById('modal-player-container');
-
-            const isPhotoSeries = project.photos && project.photos.length;
-            const isReel = project.category.includes('Reels');
-            const base = 'w-full bg-black relative flex items-center justify-center';
-            playerContainer.className = isPhotoSeries
-                ? base + ' h-[65vh] md:h-auto aspect-video'
-                : isReel
-                    ? base + ' h-[78vh] md:h-auto aspect-video'
-                    : base + ' h-[42vh] md:h-auto aspect-video';
-
-            carouselCount = 0;
-
-            if (project.photos && project.photos.length) {
-                playerContainer.innerHTML = buildCarousel(project.photos, project.title);
-                initCarousel(project.photos.length);
-            } else if (project.videoUrl) {
-                const embedUrl = toEmbedUrl(project.videoUrl);
-                const sep = embedUrl.includes('?') ? '&' : '?';
-                playerContainer.innerHTML = `
-                    <iframe src="${embedUrl}${sep}autoplay=1" title="${project.title}" class="w-full border-0 ${isReel ? 'h-full' : 'aspect-video max-h-full md:aspect-auto md:h-full'}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                `;
-            } else {
-                playerContainer.innerHTML = `
-                    <img src="${project.thumbnail}" alt="${project.title}" class="w-full h-full object-contain">
-                `;
-            }
-
-            document.getElementById('modal-title').textContent = project.title;
-            document.getElementById('modal-year').textContent = `RELEASE: ${project.year}`;
-            document.getElementById('modal-runtime').textContent = `RUN TIME: ${project.runtime}`;
-            document.getElementById('modal-description').textContent = project.description || project.logline || '';
-            const specs = project.specs || {};
-
-            document.getElementById('spec-camera').textContent = specs.camera || '—';
-            document.getElementById('spec-lens').textContent = specs.lens || '—';
-            document.getElementById('spec-aspect').textContent = specs.aspect || '—';
-
-            document.getElementById('modal-tags').innerHTML = project.category.map(c =>
-                `<span class="px-2 py-0.5 text-[10px] sm:px-2.5 sm:py-1 sm:text-xs font-semibold rounded bg-cinema-accent/20 text-cinema-accent border border-cinema-accent/30">${c}</span>`
-            ).join('');
-
-            const synopsisSection = document.getElementById('modal-synopsis-section');
-            const specsSection = document.getElementById('modal-specs-section');
-            const stillsSection = document.getElementById('modal-stills-section');
-            const stillsContainer = document.getElementById('modal-stills');
-
-            const isPhotography = project.category.includes('Photography');
-
-            synopsisSection.style.display = (isPhotography || isReel) ? 'none' : 'block';
-            specsSection.style.display = isReel ? 'none' : 'block';
-
-            const validStills = (project.stills || []).filter(s => typeof s === 'string' && s.trim() !== '');
-            const hasStills = !isReel && validStills.length > 0;
-
-            if (!hasStills) {
-                stillsSection.style.display = 'none';
-                stillsContainer.innerHTML = '';
-            } else {
-                stillsSection.style.display = 'block';
-                stillsContainer.innerHTML = validStills.map(still => `
-                    <img src="${still}" alt="Production still" class="still-thumb cursor-zoom-in rounded-lg object-cover w-full aspect-video border border-cinema-border opacity-80 hover:opacity-100 transition-opacity">
-                `).join('');
-            }
-
-            modal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-            lucide.createIcons();
-        }
-
-        function closeModal() {
-            modal.classList.add('hidden');
-            carouselCount = 0;
-            document.getElementById('modal-player-container').innerHTML = '';
-            document.body.style.overflow = 'auto';
-        }
-
-        // PRODUCTION STILLS LIGHTBOX
-        const stillsLightbox = document.createElement('div');
-        stillsLightbox.id = 'stills-lightbox';
-        stillsLightbox.className = 'fixed inset-0 z-[100] hidden items-center justify-center bg-black/95 p-4 cursor-zoom-out';
-        stillsLightbox.innerHTML = `
-            <button type="button" id="stills-close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/70 border border-cinema-border text-white text-xl hover:bg-cinema-accent hover:text-black transition-all" aria-label="Close image">&times;</button>
-            <img id="stills-lightbox-img" src="" alt="Production still" class="max-w-full max-h-full object-contain rounded-lg shadow-2xl">`;
-        document.body.appendChild(stillsLightbox);
-        const stillsLightboxImg = stillsLightbox.querySelector('#stills-lightbox-img');
-
-        function openStill(src) {
-            stillsLightboxImg.src = src;
-            stillsLightbox.classList.remove('hidden');
-            stillsLightbox.classList.add('flex');
-        }
-        function closeStill() {
-            stillsLightbox.classList.add('hidden');
-            stillsLightbox.classList.remove('flex');
-            stillsLightboxImg.src = '';
-        }
-        document.getElementById('modal-stills').addEventListener('click', (e) => {
-            const img = e.target.closest('.still-thumb');
-            if (img) openStill(img.src);
-        });
-        stillsLightbox.addEventListener('click', closeStill);
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && !stillsLightbox.classList.contains('hidden')) {
-                e.stopImmediatePropagation();
-                closeStill();
-            }
-        }, true);
-
-        modalCloseBtn.addEventListener('click', closeModal);
-        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
-
-        // BEFORE / AFTER SLIDER
-        const sliderContainer = document.getElementById('compare-slider');
-        const afterLayer = document.getElementById('compare-after-layer');
-        const afterImg = document.getElementById('compare-after-img');
-        const beforeImg = document.getElementById('compare-before-img');
-        const beforeLabel = document.getElementById('before-label');
-        const handle = document.getElementById('slider-handle');
-
-        function syncCompareWidth() {
-            const w = sliderContainer.getBoundingClientRect().width;
-            if (w > 0) afterImg.style.width = `${w}px`;
-        }
-
-        function updateSlider(x) {
-            const rect = sliderContainer.getBoundingClientRect();
-            let position = ((x - rect.left) / rect.width) * 100;
-            position = Math.max(0, Math.min(100, position));
-            afterLayer.style.width = `${position}%`;
-            handle.style.left = `${position}%`;
-            afterImg.style.width = `${rect.width}px`;
-        }
-
-        let isDragging = false;
-        sliderContainer.addEventListener('mousedown', (e) => { isDragging = true; updateSlider(e.clientX); });
-        window.addEventListener('mouseup', () => isDragging = false);
-        window.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
-
-        sliderContainer.addEventListener('touchstart', (e) => { isDragging = true; updateSlider(e.touches[0].clientX); }, { passive: true });
-        window.addEventListener('touchend', () => isDragging = false);
-        window.addEventListener('touchmove', (e) => { if (isDragging) updateSlider(e.touches[0].clientX); }, { passive: true });
-
-        window.addEventListener('resize', syncCompareWidth);
-        afterImg.addEventListener('load', syncCompareWidth);
-
-        // SCENE SWITCHER
-        const sceneButtons = document.querySelectorAll('.grade-sample-btn');
-        sceneButtons.forEach(button => {
-            button.addEventListener('click', () => {
-                beforeImg.src = button.dataset.before;
-                afterImg.src = button.dataset.after;
-                beforeLabel.textContent = button.dataset.beforeLabel || 'Before';
-                syncCompareWidth();
-
-                sceneButtons.forEach(b => {
-                    b.classList.remove('bg-cinema-accent', 'text-black');
-                    b.classList.add('bg-cinema-border/50', 'text-cinema-textMuted');
-                });
-                button.classList.add('bg-cinema-accent', 'text-black');
-                button.classList.remove('bg-cinema-border/50', 'text-cinema-textMuted');
-            });
-        });
-
-        // Mobile nav
-        const mobileBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileBtn.addEventListener('click', () => {
-            const isHidden = mobileMenu.classList.toggle('hidden');
-            mobileBtn.setAttribute('aria-expanded', String(!isHidden));
-        });
-        document.querySelectorAll('.mobile-link').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                mobileBtn.setAttribute('aria-expanded', 'false');
-            });
-        });
-
-        function showToast(message, isError = false) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toast-text').textContent = message;
-            toast.classList.toggle('bg-cinema-accent', !isError);
-            toast.classList.toggle('bg-red-500', isError);
-            toast.classList.toggle('text-black', !isError);
-            toast.classList.toggle('text-white', isError);
-            toast.classList.remove('hidden');
-            toast.classList.add('flex');
-            clearTimeout(showToast.timer);
-            showToast.timer = setTimeout(() => {
-                toast.classList.add('hidden');
-                toast.classList.remove('flex');
-            }, 5000);
-        }
-
-        // ---------- CONTACT FORM (Web3Forms) ----------
-        const WEB3FORMS_ACCESS_KEY = 'f44becde-ac77-4774-bf28-0f01db5d4e75';
-
-        const contactForm = document.getElementById('contact-form');
-        const contactSubmit = document.getElementById('contact-submit');
-
-        contactForm.addEventListener('submit', async (e) => {
-            e.preventDefault();
-
-            if (WEB3FORMS_ACCESS_KEY === 'YOUR_ACCESS_KEY_HERE') {
-                showToast('Contact form is not connected yet. Please add the access key.', true);
-                return;
-            }
-
-            const data = Object.fromEntries(new FormData(contactForm).entries());
-            data.access_key = WEB3FORMS_ACCESS_KEY;
-            data.subject = `New portfolio enquiry: ${data.inquiry_type} (from ${data.name})`;
-            data.from_name = 'Portfolio Website';
-            // Sets Reply-To header so clicking Reply in your inbox replies directly to the client
-            data.replyto = data.email;
-
-            const originalHTML = contactSubmit.innerHTML;
-            contactSubmit.disabled = true;
-            contactSubmit.textContent = 'Sending...';
-
-            try {
-                const res = await fetch('https://api.web3forms.com/submit', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                    body: JSON.stringify(data)
-                });
-                const result = await res.json();
-
-                if (result.success) {
-                    contactForm.reset();
-                    showToast('Thank you! Your enquiry has been sent. I will reply soon.');
-                } else {
-                    showToast('Something went wrong. Please try again.', true);
-                }
-            } catch (err) {
-                showToast('Network error. Please check your connection and try again.', true);
-            } finally {
-                contactSubmit.disabled = false;
-                contactSubmit.innerHTML = originalHTML;
-                lucide.createIcons();
-            }
-        });
-
-        window.onload = function () {
-            lucide.createIcons();
-            renderProjects();
-            syncCompareWidth();
-        };
-    </script>
+    <div id="works-carousel" class="relative">
+      <div class="pointer-events-none hidden sm:block absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-cinema-base to-transparent z-20"></div>
+      <div class="pointer-events-none hidden sm:block absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-cinema-base to-transparent z-20"></div>
+
+      <div id="works-stage" class="relative overflow-hidden" style="height:440px;">
+        <div id="projects-grid" class="absolute inset-0" style="perspective:1200px;"></div>
+        <button type="button" class="works-prev hidden sm:flex absolute left-4 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black items-center justify-center transition-all" aria-label="Previous project"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+        <button type="button" class="works-next hidden sm:flex absolute right-4 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black items-center justify-center transition-all" aria-label="Next project"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      </div>
+
+      <div class="mt-6 flex flex-col items-center gap-2.5">
+        <div class="flex items-center gap-4">
+          <!-- On phones the arrows sit below the cards so they never cover thumbnails -->
+          <button type="button" class="works-prev sm:hidden w-11 h-11 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Previous project"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+          <div id="works-dots" class="flex items-center gap-2 flex-wrap justify-center"></div>
+          <button type="button" class="works-next sm:hidden w-11 h-11 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Next project"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+        </div>
+        <div class="flex items-center gap-3 text-xs font-mono text-cinema-textMuted">
+          <span id="works-counter"></span>
+          <span class="sm:hidden text-cinema-accent">• Tap side card to center, center card to open</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="works-grid" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <p id="works-empty" class="hidden text-center text-sm text-cinema-textMuted py-16">No works in this category yet.</p>
+  </div>
+</section>
+
+<!-- COLOR GRADING SUITE -->
+<section id="color-grading" class="py-20 bg-cinema-card/50 border-y border-cinema-border">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cinema-accent/10 text-cinema-accent text-xs font-medium mb-3">
+        <i data-lucide="sliders" class="w-3.5 h-3.5"></i> Color Suite Breakdown
+      </div>
+      <h2 class="text-3xl font-bold text-white font-display mb-4">Interactive Color Grading Suite</h2>
+      <p class="text-cinema-textMuted text-sm">Drag the slider, or focus it and use the Left / Right arrow keys, to compare flat LOG/HLG camera footage against the final grade made in DaVinci Resolve.</p>
+    </div>
+
+    <div class="max-w-4xl mx-auto bg-cinema-card border border-cinema-border rounded-2xl p-3 shadow-2xl">
+      <div id="compare-slider" role="slider" tabindex="0" aria-label="Before and after color grade comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% graded" class="image-compare-container rounded-xl aspect-video w-full cursor-ew-resize bg-black">
+        <img id="compare-before-img" src="img/Colorgrade/E2.jpg" alt="Flat LOG footage before color grading" loading="lazy" decoding="async" draggable="false" class="w-full h-full object-contain">
+        <div id="before-label" class="absolute top-1.5 right-1.5 sm:top-4 sm:right-4 bg-black/75 backdrop-blur-md px-1.5 py-0.5 sm:px-3 sm:py-1 rounded text-[11px] sm:text-xs font-mono z-10 border border-white/10 text-white">S-Log3</div>
+
+        <div class="image-compare-after" id="compare-after-layer">
+          <img id="compare-after-img" src="img/Colorgrade/E1.jpg" alt="Final color graded footage" loading="lazy" decoding="async" draggable="false" class="h-full object-contain">
+          <div class="absolute top-1.5 left-1.5 sm:top-4 sm:left-4 bg-cinema-accent/90 backdrop-blur-md px-1.5 py-0.5 sm:px-3 sm:py-1 rounded text-[11px] sm:text-xs text-black font-semibold font-mono z-10">Film Look (Graded)</div>
+        </div>
+
+        <div class="slider-handle" id="slider-handle"><div class="slider-button"><i data-lucide="chevrons-left-right" class="w-4 h-4"></i></div></div>
+      </div>
+
+      <dl id="grade-meta" class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-4 px-2 py-3 text-xs border-t border-cinema-border/50">
+        <div><dt class="text-cinema-textMuted">Camera Profile</dt><dd id="meta-profile" class="text-white font-medium mt-0.5">Sony S-Log3</dd></div>
+        <div><dt class="text-cinema-textMuted">Color Pipeline</dt><dd id="meta-pipeline" class="text-white font-medium mt-0.5">S-Log3 → Kodak 2383 Print (Resolve)</dd></div>
+        <div><dt class="text-cinema-textMuted">Deliverable Space</dt><dd id="meta-delivery" class="text-white font-medium mt-0.5">Rec.709 Gamma 2.4</dd></div>
+      </dl>
+
+      <div class="flex flex-wrap items-start gap-2 px-2 pb-2 text-xs text-cinema-textMuted border-t border-cinema-border/50 pt-3">
+        <span class="py-1.5 mr-1">Scene:</span>
+        <button type="button" aria-pressed="true" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-accent text-black font-medium transition-all" data-before="img/Colorgrade/E2.jpg" data-after="img/Colorgrade/E1.jpg" data-before-label="S-Log3" data-profile="Sony S-Log3" data-pipeline="S-Log3 → Kodak 2383 Print (Resolve)">S-Log3 → Kodak 2383 Print</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/D2.jpg" data-after="img/Colorgrade/D1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Warm Skin &amp; Highlight Roll-off (Resolve)">HLG3 → Warm Skin &amp; Highlight Roll-off</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/C2.jpg" data-after="img/Colorgrade/C1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Moody Teal &amp; Tungsten (Resolve)">HLG3 → Moody Teal &amp; Tungsten</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/B2.jpg" data-after="img/Colorgrade/B1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Natural Daylight Contrast (Resolve)">HLG3 → Natural Daylight Contrast</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/A2.jpg" data-after="img/Colorgrade/A1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Soft Film Halation (Resolve)">HLG3 → Soft Film Halation</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 bg-cinema-card/40 border-t border-cinema-border">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold text-white font-display mb-4">Let's Collaborate on Your Next Film</h2>
+    <p class="text-cinema-textMuted text-sm max-w-xl mx-auto mb-10">Available for directing, cinematography gigs, short film editing, and DaVinci Resolve color grading projects.</p>
+
+    <form id="contact-form" class="space-y-4 text-left max-w-xl mx-auto bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8 shadow-xl">
+      <!-- Spam trap: real visitors never see or fill this -->
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="contact-name" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Your Name</label>
+          <input id="contact-name" type="text" name="name" required class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-cinema-accent transition-colors" placeholder="Jane Doe">
+        </div>
+        <div>
+          <label for="contact-email" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Your Email</label>
+          <input id="contact-email" type="email" name="email" required class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-cinema-accent transition-colors" placeholder="jane@example.com">
+        </div>
+      </div>
+      <div>
+        <label for="contact-inquiry" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Inquiry Type</label>
+        <select id="contact-inquiry" name="inquiry_type" class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-cinema-accent transition-colors">
+          <option>Full Short Film Collaboration</option>
+          <option>Color Grading Project</option>
+          <option>Cinematography / DP Gigs</option>
+          <option>Editing &amp; Post-Production</option>
+          <option>Commercial Reel / Music Video</option>
+          <option>Photography Session</option>
+          <option>Other Works</option>
+        </select>
+      </div>
+      <div>
+        <label for="contact-message" class="block text-xs font-medium text-cinema-textMuted mb-1.5">Project Details</label>
+        <textarea id="contact-message" name="message" rows="4" required class="w-full bg-cinema-base border border-cinema-border rounded-lg px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:outline-none focus:border-cinema-accent transition-colors" placeholder="Tell me about the project timeline, logline, deliverables, or requirements..."></textarea>
+      </div>
+      <button type="submit" id="contact-submit" class="w-full py-3.5 bg-cinema-accent text-black font-semibold rounded-lg hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center justify-center gap-2">
+        <i data-lucide="send" class="w-4 h-4"></i> Send Project Message
+      </button>
+    </form>
+
+    <!-- Direct contact. Edit CONTACT_EMAIL in the script config -->
+    <div class="max-w-xl mx-auto mt-6 bg-cinema-card/60 border border-cinema-border rounded-2xl p-5 sm:p-6 text-left space-y-4">
+      <h3 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono">Prefer to reach out directly?</h3>
+      <div class="flex flex-wrap items-center gap-3">
+        <a id="email-link" href="#" class="inline-flex items-center gap-2 text-sm text-white hover:text-cinema-accent transition-colors"><i data-lucide="mail" class="w-4 h-4 text-cinema-accent"></i> <span id="email-text"></span></a>
+        <button type="button" id="copy-email-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cinema-border text-white text-xs font-semibold hover:bg-cinema-accent hover:text-black transition-colors"><i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Email</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://www.instagram.com/niranjandrafts/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-white hover:text-cinema-accent transition-colors"><i data-lucide="instagram" class="w-4 h-4 text-cinema-accent"></i> Message on Instagram</a>
+      </div>
+    </div>
+
+    <div class="flex justify-center gap-6 mt-12 pt-8 border-t border-cinema-border/40 text-cinema-textMuted">
+      <a href="https://vimeo.com/niranjancs" target="_blank" rel="noopener noreferrer" class="hover:text-cinema-accent transition-colors flex items-center gap-2 text-xs"><i data-lucide="video" class="w-4 h-4"></i> Vimeo</a>
+      <a href="https://www.youtube.com/@nxjnnnnnn" target="_blank" rel="noopener noreferrer" class="hover:text-cinema-accent transition-colors flex items-center gap-2 text-xs"><i data-lucide="youtube" class="w-4 h-4"></i> YouTube</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="py-6 border-t border-cinema-border text-center text-xs text-cinema-textMuted">
+  <p>&copy; 2026 Niranjan C S. All Rights Reserved.</p>
+</footer>
+
+<!-- PROJECT MODAL -->
+<div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-lg overflow-y-auto p-0 sm:p-6 md:p-10">
+  <div class="max-w-5xl mx-auto bg-cinema-card border border-cinema-border rounded-none sm:rounded-2xl overflow-hidden shadow-2xl relative my-0 sm:my-8 min-h-full sm:min-h-0">
+    <button id="modal-close-btn" type="button" aria-label="Close project modal" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 w-10 h-10 rounded-full bg-black/80 border border-cinema-border text-gray-300 hover:text-black hover:bg-cinema-accent flex items-center justify-center transition-all shadow-lg">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <div id="modal-player-container" class="w-full aspect-video bg-black relative flex items-center justify-center"></div>
+    <div class="p-4 sm:p-8 space-y-4 sm:space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 sm:gap-4 border-b border-cinema-border pb-3 sm:pb-4">
+        <div>
+          <div id="modal-tags" class="flex flex-wrap gap-1.5 sm:gap-2 mb-1.5 sm:mb-2"></div>
+          <h2 id="modal-title" class="text-lg sm:text-3xl font-bold text-white font-display leading-tight"></h2>
+        </div>
+        <div class="flex gap-3 sm:block sm:text-right">
+          <span id="modal-year" class="text-[11px] sm:text-xs text-cinema-textMuted sm:block font-mono"></span>
+          <span id="modal-runtime" class="text-[11px] sm:text-xs text-cinema-accent font-semibold"></span>
+        </div>
+      </div>
+      <div id="modal-synopsis-section">
+        <h4 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono mb-2">Synopsis &amp; Director's Statement</h4>
+        <p id="modal-description" class="text-sm text-gray-300 leading-relaxed"></p>
+      </div>
+      <div id="modal-specs-section" class="bg-cinema-base/80 border border-cinema-border rounded-xl p-3 sm:p-4">
+        <h4 class="text-[11px] sm:text-xs uppercase tracking-wider text-cinema-accent font-mono mb-2 sm:mb-3">Technical Film Specs</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1.5 md:gap-4 text-xs">
+          <div class="flex justify-between gap-3 md:block"><span class="text-cinema-textMuted shrink-0 md:block">Camera System</span><span id="spec-camera" class="font-medium text-white text-right md:text-left"></span></div>
+          <div class="flex justify-between gap-3 md:block"><span class="text-cinema-textMuted shrink-0 md:block">Lenses</span><span id="spec-lens" class="font-medium text-white text-right md:text-left"></span></div>
+          <div class="flex justify-between gap-3 md:block"><span class="text-cinema-textMuted shrink-0 md:block">Aspect Ratio</span><span id="spec-aspect" class="font-medium text-white text-right md:text-left"></span></div>
+        </div>
+      </div>
+      <div id="modal-stills-section">
+        <h4 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono mb-3">Production Stills</h4>
+        <div id="modal-stills" class="grid grid-cols-3 gap-2 max-w-md"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SHOWREEL MODAL -->
+<div id="showreel-modal" role="dialog" aria-modal="true" aria-label="Showreel" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/95 p-4">
+  <button id="showreel-close" type="button" aria-label="Close showreel" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/80 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <div id="showreel-player" class="w-full max-w-5xl aspect-video bg-black rounded-xl overflow-hidden"></div>
+</div>
+
+<!-- FULLSCREEN LIGHTBOX (production stills + photography series) -->
+<div id="stills-lightbox" role="dialog" aria-modal="true" aria-label="Full screen image" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/95 p-4 cursor-zoom-out">
+  <button type="button" id="stills-close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/70 border border-cinema-border text-white text-xl hover:bg-cinema-accent hover:text-black transition-all" aria-label="Close image">&times;</button>
+  <button type="button" id="stills-prev" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/70 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center" aria-label="Previous image"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+  <button type="button" id="stills-next" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/70 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center" aria-label="Next image"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+  <img id="stills-lightbox-img" src="" alt="Full screen view" class="max-w-full max-h-full object-contain rounded-lg shadow-2xl">
+</div>
+
+<!-- TOAST -->
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-[110] hidden bg-cinema-accent text-black font-semibold px-5 py-3 rounded-xl shadow-2xl items-center gap-3">
+  <i data-lucide="check-circle" class="w-5 h-5"></i>
+  <span id="toast-text"></span>
+</div>
+
+<script>
+/* =====================  CONFIG: EDIT THESE  ===================== */
+const CONTACT_EMAIL = 'niranjancs006@gmail.com';        // TODO: your real email
+// TODO: swap this placeholder for your real showreel (Vimeo "player.vimeo.com/video/ID" or YouTube "youtube.com/embed/ID")
+const SHOWREEL_URL = 'https://player.vimeo.com/video/000000000';
+const WEB3FORMS_ACCESS_KEY = 'f44becde-ac77-4774-bf28-0f01db5d4e75';
+// Telegram instant alerts for new enquiries
+const TELEGRAM_BOT_TOKEN = '9083825358:AAF3zaWpX_SoltbUjooBNqvNQjTqa911zS4';
+const TELEGRAM_CHAT_ID = '1397574507';
+/* ================================================================= */
+
+const $ = (id) => document.getElementById(id);
+const isOpen = (el) => !el.classList.contains('hidden');
+
+const projects = [
+  {
+    id: 1,
+    title: "Battle of Dukes",
+    category: ["Direction", "Cinematography", "Editing"],
+    thumbnail: "img/Thumbnails/BOD thumbnail .jpg",
+    videoUrl: "https://www.youtube.com/embed/WXBUvi4ZOjU",
+    runtime: "5 mins 54 secs",
+    year: "2026",
+    logline: "An underdog fighter wins a brutal match by turning his memories of childhood bullying into fuel for his victory.",
+    description: "Directed and filmed for my 2nd-year college project. Shot entirely on campus on a tight budget, focusing on realistic low-light nuances and emotional pacing.",
+    specs: { camera: "Sony A7M4 | Sony A7S3", lens: "Sony 50mm F1.8 FE | Sigma 24mm F1.4 DGDN", aspect: "2.35:1 CinemaScope" },
+    stills: ["img/Stills/BODs1.jpeg", "img/Stills/BODs2.jpeg", "img/Stills/BODs3.jpg"]
+  },
+  {
+    id: 2,
+    title: "Hridyam Sarees Ad Film",
+    category: ["Cinematography", "Editing"],
+    thumbnail: "img/Thumbnails/HS thumbnail .jpg",
+    videoUrl: "https://www.youtube.com/embed/Os4gP5cCJyQ",
+    runtime: "02 mins 06 secs",
+    year: "2026",
+    logline: "Sarees are more than just fabric; they are stories woven with love, memories, and emotions.",
+    description: "A two-minute ad film for Hridyam Sarees, built around the idea that a saree carries family memory from one generation to the next. I shot, cut and graded it, keeping the pacing slow enough for the fabric and the faces to breathe.",
+    specs: { camera: "Sony a6700", lens: "Sony 50mm F1.8 FE | Sony 24mm F1.4", aspect: "1.90:1 DCI Full" },
+    stills: []
+  },
+  {
+    id: 5,
+    title: "Thedathe Music Video",
+    category: ["Direction", "Cinematography", "Editing"],
+    thumbnail: "img/Thumbnails/Thedathe.jpg",
+    videoUrl: "https://www.youtube.com/embed/L6NwVD3A6_4",
+    runtime: "3 mins 53 secs",
+    year: "2025",
+    logline: "A Malayalam music video by Siddharth Ranjit about finding love in unexpected moments.",
+    description: "Thedathe is a Malayalam song by Siddharth Ranjit that speaks volumes about finding love in the most unexpected moments. You don’t have to search for love—just hope that it finds you.",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8 FE | Tamron 17-35mm F2.8", aspect: "4:3" },
+    stills: []
+  },
+  {
+    id: 3,
+    title: "Aldren",
+    category: ["Photography"],
+    thumbnail: "img/Aldren/AL1.jpg",
+    videoUrl: "",
+    photos: ["img/Aldren/AL1.jpg", "img/Aldren/AL2.jpg", "img/Aldren/AL3.jpg", "img/Aldren/AL4.jpg", "img/Aldren/AL5.jpg", "img/Aldren/AL6.jpg"],
+    runtime: "Photo Series",
+    year: "2026",
+    logline: "A high-contrast portrait photo series.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8", aspect: "3:2 Original Frame" },
+    stills: []
+  },
+  {
+    id: 4,
+    title: "Diya",
+    category: ["Photography"],
+    thumbnail: "img/Diya1/C2.jpg",
+    videoUrl: "",
+    photos: ["img/Diya1/C2.jpg", "img/Diya1/C1.jpg", "img/Diya1/C3.jpg", "img/Diya1/C4.jpg", "img/Diya1/C5.jpg", "img/Diya1/C6.jpg"],
+    runtime: "Photo Series",
+    year: "2026",
+    logline: "A cinematic portrait photo series.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8", aspect: "2.35:1 Anamorphic Frame" },
+    stills: []
+  },
+  {
+    id: 6,
+    title: "Saree Reel for Mayura Designs",
+    category: ["Reels"],
+    thumbnail: "img/Reel/R5.jpg",
+    videoUrl: "https://player.vimeo.com/video/1242369371",
+    runtime: "35 secs",
+    year: "2026",
+    logline: "Commercial fashion reel crafted for Mayura Designs.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8 FE", aspect: "2.35:1" },
+    stills: []
+  },
+  {
+    id: 7,
+    title: "Syndrone Polo Shirt Reel",
+    category: ["Reels"],
+    thumbnail: "img/Reel/R1.jpg",
+    videoUrl: "https://player.vimeo.com/video/1237680103",
+    runtime: "20 secs",
+    year: "2026",
+    logline: "Brand collaboration reel for Syndrone Clothing.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8 FE", aspect: "4:3" },
+    stills: []
+  },
+  {
+    id: 8,
+    title: "Arsha",
+    category: ["Photography"],
+    thumbnail: "img/Arsha1/Ar1.jpeg",
+    videoUrl: "",
+    photos: ["img/Arsha1/Ar1.jpeg", "img/Arsha1/Ar3.jpeg", "img/Arsha1/Ar2.jpeg", "img/Arsha1/Ar4.jpeg", "img/Arsha1/Ar6.jpeg", "img/Arsha1/Ar5.jpeg"],
+    runtime: "Photo Series",
+    year: "2025",
+    logline: "Kodak film-emulation portrait series.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8", aspect: "3:2 Original Frame" },
+    stills: []
+  },
+  {
+    id: 9,
+    title: "Chandra from DC Reimagined",
+    category: ["Reels"],
+    thumbnail: "img/Reel/R3.jpg",
+    videoUrl: "https://player.vimeo.com/video/1242359107",
+    runtime: "30 secs",
+    year: "2026",
+    logline: "Stylized visual reimagining inspired by Chandra from DC.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8 FE", aspect: "2.35:1" },
+    stills: []
+  },
+  {
+    id: 10,
+    title: "GoodFellas",
+    category: ["Reels"],
+    thumbnail: "img/Reel/R2.jpg",
+    videoUrl: "https://player.vimeo.com/video/1237848956",
+    runtime: "39 secs",
+    year: "2026",
+    logline: "Visual homage and pacing study inspired by classic crime cinema.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8 FE | Tamron 17-35mm F2.8", aspect: "4:3" },
+    stills: []
+  },
+  {
+    id: 11,
+    title: "Lokah Recreation",
+    category: ["Reels"],
+    thumbnail: "img/Reel/R4.jpg",
+    videoUrl: "https://player.vimeo.com/video/1242365884",
+    runtime: "31 secs",
+    year: "2025",
+    logline: "Visual recreation of the Lokah world and atmosphere.",
+    description: "",
+    specs: { camera: "Sony A6600", lens: "Sony 50mm F1.8 FE", aspect: "2.35:1" },
+    stills: []
+  }
+];
+
+/* ---------- Shared state & elements ---------- */
+const modal = $('project-modal');
+const modalCloseBtn = $('modal-close-btn');
+const showreelModal = $('showreel-modal');
+const lightbox = $('stills-lightbox');
+const lightboxImg = $('stills-lightbox-img');
+const mobileBtn = $('mobile-menu-btn');
+const mobileMenu = $('mobile-menu');
+const worksStage = $('works-stage');
+const projectsGrid = $('projects-grid');
+const worksGridEl = $('works-grid');
+const worksDots = $('works-dots');
+const worksCounter = $('works-counter');
+const worksEmpty = $('works-empty');
+const sliderContainer = $('compare-slider');
+
+let worksIndex = 0;
+let currentList = [];
+let viewMode = 'carousel';
+let currentFilter = 'all';
+let carouselIndex = 0;
+let carouselCount = 0;
+let currentPhotos = [];
+let currentStills = [];
+let modalTrigger = null;
+let showreelTrigger = null;
+
+function syncScrollLock() {
+  document.body.style.overflow = (isOpen(modal) || isOpen(showreelModal) || isOpen(lightbox)) ? 'hidden' : '';
+}
+
+/* ---------- Toast ---------- */
+function showToast(message, isError = false) {
+  const toast = $('toast');
+  $('toast-text').textContent = message;
+  toast.classList.toggle('bg-cinema-accent', !isError);
+  toast.classList.toggle('bg-red-700', isError);
+  toast.classList.toggle('text-black', !isError);
+  toast.classList.toggle('text-white', isError);
+  toast.classList.remove('hidden');
+  toast.classList.add('flex');
+  clearTimeout(showToast.timer);
+  showToast.timer = setTimeout(() => { toast.classList.add('hidden'); toast.classList.remove('flex'); }, 5000);
+}
+
+/* ---------- Filters (generated from every unique category tag) ---------- */
+// Filter pills to hide. Remove 'Editing' from this list to show its pill again.
+const HIDDEN_FILTERS = ['Editing'];
+const filterBar = $('filter-bar');
+const ACTIVE_PILL = ['bg-cinema-accent', 'text-black'];
+const IDLE_PILL = ['text-cinema-textMuted', 'hover:text-white'];
+function buildFilters() {
+  const cats = ['all', ...new Set(projects.flatMap(p => p.category))].filter(c => !HIDDEN_FILTERS.includes(c));
+  filterBar.innerHTML = cats.map(c =>
+    `<button type="button" class="filter-btn px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-semibold transition-all" data-filter="${c}">${c === 'all' ? 'All Works' : c}</button>`
+  ).join('');
+  filterBar.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => { currentFilter = btn.dataset.filter; renderProjects(currentFilter); });
+  });
+}
+function paintFilters() {
+  filterBar.querySelectorAll('.filter-btn').forEach(b => {
+    const on = b.dataset.filter === currentFilter;
+    b.classList.remove(...ACTIVE_PILL, ...IDLE_PILL);
+    b.classList.add(...(on ? ACTIVE_PILL : IDLE_PILL));
+    b.setAttribute('aria-pressed', String(on));
+  });
+}
+
+/* ---------- Works: cards, carousel, grid ---------- */
+function cardInner(p) {
+  const tags = p.category.map(cat =>
+    `<span class="px-2 py-0.5 text-[11px] font-semibold tracking-wide rounded bg-black/70 border border-white/10 text-cinema-accent">${cat}</span>`).join('');
+  const hasVideo = Boolean(p.videoUrl);
+  return `
+    <div class="relative aspect-video overflow-hidden bg-black">
+      <img src="${p.thumbnail}" alt="${p.title}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+      <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+      <div class="absolute top-3 left-3 flex flex-wrap gap-1">${tags}</div>
+      <div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-[11px] font-mono text-cinema-textMuted">${p.runtime}</div>
+      ${hasVideo ? `<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+        <div class="w-12 h-12 rounded-full bg-cinema-accent text-black flex items-center justify-center shadow-lg"><i data-lucide="play" class="w-5 h-5 fill-current ml-0.5"></i></div></div>` : ''}
+    </div>
+    <div class="p-5 flex-1 flex flex-col justify-between">
+      <div>
+        <div class="text-xs text-cinema-textMuted font-mono mb-1">${p.year}</div>
+        <h3 class="text-lg font-bold text-white font-display group-hover:text-cinema-accent transition-colors">${p.title}</h3>
+        <p class="text-xs text-cinema-textMuted mt-2 line-clamp-2">${p.logline}</p>
+      </div>
+      <div class="mt-4 pt-3 border-t border-cinema-border/50 flex items-center justify-between text-xs text-cinema-accent font-medium">
+        <span>View Full Project Specs</span>
+        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+      </div>
+    </div>`;
+}
+
+function enterActivates(el) {
+  el.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+  });
+}
+
+function renderProjects(filter = currentFilter) {
+  currentFilter = filter;
+  projectsGrid.innerHTML = '';
+  worksGridEl.innerHTML = '';
+  currentList = filter === 'all' ? projects : projects.filter(p => p.category.includes(filter));
+  worksIndex = 0;
+  worksEmpty.classList.toggle('hidden', currentList.length > 0);
+
+  currentList.forEach((project, i) => {
+    const card = document.createElement('div');
+    card.className = "work-card absolute top-0 left-1/2 w-[68%] sm:w-[58%] md:w-[46%] lg:w-[34%] max-w-md group bg-cinema-card border border-cinema-border rounded-xl overflow-hidden hover:border-cinema-accent/50 cursor-pointer flex flex-col transition-all duration-500 ease-out";
+    card.setAttribute('role', 'button');
+    card.tabIndex = -1;
+    card.innerHTML = cardInner(project);
+    card.addEventListener('click', () => { if (i === worksIndex) openModal(project, card); else goToWork(i); });
+    enterActivates(card);
+    projectsGrid.appendChild(card);
+
+    const g = document.createElement('div');
+    g.className = "group bg-cinema-card border border-cinema-border rounded-xl overflow-hidden hover:border-cinema-accent/50 cursor-pointer flex flex-col transition-colors";
+    g.setAttribute('role', 'button');
+    g.tabIndex = 0;
+    g.setAttribute('aria-label', `Open ${project.title}`);
+    g.innerHTML = cardInner(project);
+    g.addEventListener('click', () => openModal(project, g));
+    enterActivates(g);
+    worksGridEl.appendChild(g);
+  });
+
+  worksDots.innerHTML = currentList.map((p, i) =>
+    `<button type="button" class="works-dot h-2 rounded-full transition-all duration-300 bg-white/50 hover:bg-white/80 w-2" data-index="${i}" aria-label="Show ${p.title}"></button>`).join('');
+
+  paintFilters();
+  lucide.createIcons();
+  layoutWorks();
+}
+
+function layoutWorks() {
+  const cards = Array.from(projectsGrid.children);
+  if (viewMode !== 'carousel') return;
+  if (!cards.length) { worksStage.style.height = '0px'; worksCounter.textContent = ''; return; }
+
+  cards.forEach(c => { c.style.height = 'auto'; });
+  const maxH = Math.max(...cards.map(c => c.offsetHeight));
+  cards.forEach(c => { c.style.height = maxH + 'px'; c.style.top = '30px'; });
+  worksStage.style.height = (maxH + 60) + 'px';
+  const step = cards[0].offsetWidth * 0.6;
+
+  cards.forEach((card, i) => {
+    const o = i - worksIndex, abs = Math.abs(o), sign = Math.sign(o);
+    const tx = abs === 0 ? 0 : sign * (step + (abs - 1) * step * 0.55);
+    const scale = Math.max(0.7, 1 - abs * 0.1);
+    card.style.transform = `translateX(calc(-50% + ${tx}px)) translateZ(${-abs * 140}px) rotateY(${sign * 40}deg) scale(${scale})`;
+    card.style.opacity = abs === 0 ? 1 : abs === 1 ? 0.75 : abs === 2 ? 0.35 : 0;
+    card.style.zIndex = 10 - abs;
+    card.style.pointerEvents = abs > 2 ? 'none' : 'auto';
+    card.style.filter = abs === 0 ? 'none' : 'brightness(0.65)';
+    card.classList.toggle('work-active', abs === 0);
+    card.tabIndex = abs === 0 ? 0 : -1;
+    card.setAttribute('aria-label', abs === 0 ? `Open ${currentList[i].title}` : `Show ${currentList[i].title}`);
+    if (abs === 0) card.setAttribute('aria-current', 'true'); else card.removeAttribute('aria-current');
+  });
+
+  worksDots.querySelectorAll('.works-dot').forEach((dot, i) => {
+    const active = i === worksIndex;
+    dot.classList.toggle('w-7', active);
+    dot.classList.toggle('bg-cinema-accent', active);
+    dot.classList.toggle('w-2', !active);
+    dot.classList.toggle('bg-white/50', !active);
+  });
+  worksCounter.textContent = `${String(worksIndex + 1).padStart(2, '0')} / ${String(cards.length).padStart(2, '0')}`;
+  document.querySelectorAll('.works-prev').forEach(b => b.style.opacity = worksIndex === 0 ? '0.4' : '1');
+  document.querySelectorAll('.works-next').forEach(b => b.style.opacity = worksIndex === cards.length - 1 ? '0.4' : '1');
+}
+
+function goToWork(index, focusCard = false) {
+  if (!currentList.length) return;
+  worksIndex = Math.max(0, Math.min(currentList.length - 1, index));
+  layoutWorks();
+  if (focusCard) projectsGrid.children[worksIndex]?.focus({ preventScroll: true });
+}
+
+document.querySelectorAll('.works-prev').forEach(b => b.addEventListener('click', () => goToWork(worksIndex - 1)));
+document.querySelectorAll('.works-next').forEach(b => b.addEventListener('click', () => goToWork(worksIndex + 1)));
+worksDots.addEventListener('click', (e) => { const d = e.target.closest('.works-dot'); if (d) goToWork(Number(d.dataset.index)); });
+
+let worksTouchX = null;
+worksStage.addEventListener('touchstart', (e) => { worksTouchX = e.touches[0].clientX; }, { passive: true });
+worksStage.addEventListener('touchend', (e) => {
+  if (worksTouchX === null) return;
+  const diff = e.changedTouches[0].clientX - worksTouchX;
+  if (Math.abs(diff) > 50) goToWork(worksIndex + (diff < 0 ? 1 : -1));
+  worksTouchX = null;
+});
+
+window.addEventListener('resize', layoutWorks);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutWorks);
+
+/* View toggle */
+function setView(mode) {
+  viewMode = mode;
+  $('works-carousel').classList.toggle('hidden', mode !== 'carousel');
+  worksGridEl.classList.toggle('hidden', mode !== 'grid');
+  [['view-carousel', 'carousel'], ['view-grid', 'grid']].forEach(([id, m]) => {
+    const b = $(id), on = m === mode;
+    if (!b) return; // toggle buttons are commented out in the HTML
+    b.setAttribute('aria-pressed', String(on));
+    b.classList.remove(...ACTIVE_PILL, ...IDLE_PILL);
+    b.classList.add(...(on ? ACTIVE_PILL : IDLE_PILL));
+  });
+  if (mode === 'carousel') requestAnimationFrame(layoutWorks);
+}
+$('view-carousel')?.addEventListener('click', () => setView('carousel'));
+$('view-grid')?.addEventListener('click', () => setView('grid'));
+
+/* ---------- Embeds ---------- */
+function toEmbedUrl(url) {
+  if (!url) return url;
+  let m = url.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/([a-z0-9]+))?/i);
+  if (m) return `https://player.vimeo.com/video/${m[1]}` + (m[2] ? `?h=${m[2]}` : '');
+  m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/);
+  if (m) return `https://www.youtube.com/embed/${m[1]}`;
+  return url;
+}
+const IFRAME_ALLOW = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+
+/* ---------- Photography carousel (inside project modal) ---------- */
+function buildCarousel(photos, title) {
+  const slides = photos.map((src, i) => `
+    <div class="w-full h-full shrink-0 flex items-center justify-center bg-black">
+      <img src="${src}" alt="${title} - photo ${i + 1}" ${i === 0 ? '' : 'loading="lazy"'} decoding="async" data-index="${i}" tabindex="0" role="button" aria-label="View ${title} photo ${i + 1} full screen" class="photo-slide cursor-zoom-in max-w-full max-h-full object-contain" draggable="false">
+    </div>`).join('');
+  const dots = photos.map((_, i) =>
+    `<button type="button" class="carousel-dot h-2 rounded-full transition-all duration-300 bg-white/50 hover:bg-white/80 w-2" data-index="${i}" aria-label="Go to photo ${i + 1}"></button>`).join('');
+  return `
+    <div id="photo-carousel" class="relative w-full h-full overflow-hidden select-none">
+      <div id="carousel-track" class="flex h-full transition-transform duration-500 ease-out">${slides}</div>
+      <button type="button" id="carousel-prev" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/60 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Previous photo"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+      <button type="button" id="carousel-next" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/60 border border-cinema-border text-white hover:bg-cinema-accent hover:text-black flex items-center justify-center transition-all" aria-label="Next photo"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      <div id="carousel-counter" class="absolute top-4 left-4 z-10 bg-black/70 px-3 py-1 rounded text-xs font-mono text-gray-200 border border-white/10"></div>
+      <div class="absolute bottom-4 inset-x-0 z-10 flex justify-center items-center gap-2">${dots}</div>
+    </div>`;
+}
+
+function goToSlide(index) {
+  if (!carouselCount) return;
+  carouselIndex = (index + carouselCount) % carouselCount;
+  $('carousel-track').style.transform = `translateX(-${carouselIndex * 100}%)`;
+  $('carousel-counter').textContent = `${carouselIndex + 1} / ${carouselCount}`;
+  document.querySelectorAll('.carousel-dot').forEach((dot, i) => {
+    const active = i === carouselIndex;
+    dot.classList.toggle('w-6', active);
+    dot.classList.toggle('bg-cinema-accent', active);
+    dot.classList.toggle('w-2', !active);
+    dot.classList.toggle('bg-white/50', !active);
+  });
+}
+
+function initCarousel(count) {
+  carouselCount = count;
+  const root = $('photo-carousel');
+  $('carousel-prev').addEventListener('click', () => goToSlide(carouselIndex - 1));
+  $('carousel-next').addEventListener('click', () => goToSlide(carouselIndex + 1));
+  root.querySelectorAll('.carousel-dot').forEach(dot => dot.addEventListener('click', () => goToSlide(Number(dot.dataset.index))));
+  let startX = null;
+  root.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', e => {
+    if (startX === null) return;
+    const diff = e.changedTouches[0].clientX - startX;
+    if (Math.abs(diff) > 50) goToSlide(carouselIndex + (diff < 0 ? 1 : -1));
+    startX = null;
+  });
+  goToSlide(0);
+}
+
+/* ---------- Project modal ---------- */
+function openModal(project, trigger) {
+  modalTrigger = trigger || document.activeElement;
+  const playerContainer = $('modal-player-container');
+  const isPhotoSeries = project.photos && project.photos.length;
+  const isReel = project.category.includes('Reels');
+  const base = 'w-full bg-black relative flex items-center justify-center';
+  playerContainer.className = isPhotoSeries ? base + ' h-[65vh] md:h-auto aspect-video'
+    : isReel ? base + ' h-[78vh] md:h-auto aspect-video'
+    : base + ' h-[42vh] md:h-auto aspect-video';
+
+  carouselCount = 0;
+  currentPhotos = isPhotoSeries ? project.photos : [];
+
+  if (isPhotoSeries) {
+    playerContainer.innerHTML = buildCarousel(project.photos, project.title);
+    initCarousel(project.photos.length);
+  } else if (project.videoUrl) {
+    const embedUrl = toEmbedUrl(project.videoUrl);
+    const sep = embedUrl.includes('?') ? '&' : '?';
+    playerContainer.innerHTML = `<iframe src="${embedUrl}${sep}autoplay=1" title="${project.title}" class="w-full border-0 ${isReel ? 'h-full' : 'aspect-video max-h-full md:aspect-auto md:h-full'}" allow="${IFRAME_ALLOW}" allowfullscreen></iframe>`;
+  } else {
+    playerContainer.innerHTML = `<img src="${project.thumbnail}" alt="${project.title}" class="w-full h-full object-contain">`;
+  }
+
+  $('modal-title').textContent = project.title;
+  $('modal-year').textContent = `RELEASE: ${project.year}`;
+  $('modal-runtime').textContent = `RUN TIME: ${project.runtime}`;
+  $('modal-description').textContent = project.description || project.logline || '';
+  const specs = project.specs || {};
+  $('spec-camera').textContent = specs.camera || '—';
+  $('spec-lens').textContent = specs.lens || '—';
+  $('spec-aspect').textContent = specs.aspect || '—';
+  $('modal-tags').innerHTML = project.category.map(c =>
+    `<span class="px-2 py-0.5 text-[11px] sm:px-2.5 sm:py-1 sm:text-xs font-semibold rounded bg-cinema-accent/20 text-cinema-accent border border-cinema-accent/30">${c}</span>`).join('');
+
+  const isPhotography = project.category.includes('Photography');
+  $('modal-synopsis-section').style.display = (isPhotography || isReel) ? 'none' : 'block';
+  // Specs show for every project that has specs (reels included)
+  $('modal-specs-section').style.display = project.specs ? 'block' : 'none';
+
+  currentStills = (project.stills || []).filter(s => typeof s === 'string' && s.trim() !== '');
+  const hasStills = !isReel && currentStills.length > 0;
+  const stillsSection = $('modal-stills-section');
+  const stillsContainer = $('modal-stills');
+  if (!hasStills) {
+    stillsSection.style.display = 'none';
+    stillsContainer.innerHTML = '';
+    currentStills = [];
+  } else {
+    stillsSection.style.display = 'block';
+    stillsContainer.innerHTML = currentStills.map((still, i) =>
+      `<img src="${still}" alt="${project.title} production still ${i + 1}" loading="lazy" decoding="async" tabindex="0" role="button" aria-label="View production still ${i + 1} full screen" class="still-thumb cursor-zoom-in rounded-lg object-cover w-full aspect-video border border-cinema-border opacity-80 hover:opacity-100 transition-opacity">`).join('');
+  }
+
+  modal.classList.remove('hidden');
+  modal.scrollTop = 0;
+  syncScrollLock();
+  lucide.createIcons();
+  modalCloseBtn.focus();
+}
+
+function closeModal() {
+  modal.classList.add('hidden');
+  carouselCount = 0;
+  $('modal-player-container').innerHTML = '';
+  syncScrollLock();
+  if (modalTrigger && document.contains(modalTrigger)) modalTrigger.focus({ preventScroll: true });
+  modalTrigger = null;
+}
+modalCloseBtn.addEventListener('click', closeModal);
+modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+/* ---------- Fullscreen lightbox (stills + photography series) ---------- */
+let lbList = [], lbIndex = 0, lbTrigger = null;
+function showLightboxImage() {
+  lightboxImg.src = lbList[lbIndex];
+  const multi = lbList.length > 1;
+  $('stills-prev').classList.toggle('hidden', !multi);
+  $('stills-next').classList.toggle('hidden', !multi);
+}
+function openStill(list, index, trigger) {
+  lbList = list; lbIndex = index; lbTrigger = trigger || document.activeElement;
+  showLightboxImage();
+  lightbox.classList.remove('hidden');
+  lightbox.classList.add('flex');
+  syncScrollLock();
+  $('stills-close').focus();
+}
+function stepLightbox(d) { if (lbList.length > 1) { lbIndex = (lbIndex + d + lbList.length) % lbList.length; showLightboxImage(); } }
+function closeStill() {
+  lightbox.classList.add('hidden');
+  lightbox.classList.remove('flex');
+  lightboxImg.src = '';
+  syncScrollLock();
+  const back = (lbTrigger && document.contains(lbTrigger)) ? lbTrigger : (isOpen(modal) ? modalCloseBtn : null);
+  if (back) back.focus({ preventScroll: true });
+  lbTrigger = null;
+}
+$('modal-stills').addEventListener('click', (e) => {
+  const img = e.target.closest('.still-thumb');
+  if (img) openStill(currentStills, Array.from($('modal-stills').children).indexOf(img), img);
+});
+$('modal-player-container').addEventListener('click', (e) => {
+  const s = e.target.closest('.photo-slide');
+  if (s) openStill(currentPhotos, Number(s.dataset.index), s);
+});
+lightbox.addEventListener('click', closeStill);
+$('stills-prev').addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(-1); });
+$('stills-next').addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(1); });
+$('stills-close').addEventListener('click', (e) => { e.stopPropagation(); closeStill(); });
+
+/* ---------- Showreel ---------- */
+function openShowreel() {
+  showreelTrigger = document.activeElement;
+  const url = toEmbedUrl(SHOWREEL_URL);
+  const sep = url.includes('?') ? '&' : '?';
+  $('showreel-player').innerHTML = `<iframe src="${url}${sep}autoplay=1" title="Niranjan C S showreel" class="w-full h-full border-0" allow="${IFRAME_ALLOW}" allowfullscreen></iframe>`;
+  showreelModal.classList.remove('hidden');
+  showreelModal.classList.add('flex');
+  syncScrollLock();
+  $('showreel-close').focus();
+}
+function closeShowreel() {
+  showreelModal.classList.add('hidden');
+  showreelModal.classList.remove('flex');
+  $('showreel-player').innerHTML = '';
+  syncScrollLock();
+  if (showreelTrigger && document.contains(showreelTrigger)) showreelTrigger.focus({ preventScroll: true });
+}
+$('showreel-btn').addEventListener('click', openShowreel);
+$('showreel-close').addEventListener('click', closeShowreel);
+showreelModal.addEventListener('click', (e) => { if (e.target === showreelModal) closeShowreel(); });
+
+/* ---------- Mobile nav ---------- */
+function closeMobileMenu(returnFocus = false) {
+  mobileMenu.classList.add('hidden');
+  mobileBtn.setAttribute('aria-expanded', 'false');
+  if (returnFocus) mobileBtn.focus();
+}
+mobileBtn.addEventListener('click', () => {
+  const hidden = mobileMenu.classList.toggle('hidden');
+  mobileBtn.setAttribute('aria-expanded', String(!hidden));
+});
+document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => closeMobileMenu()));
+
+/* ---------- Before / After slider ---------- */
+const afterLayer = $('compare-after-layer');
+const afterImg = $('compare-after-img');
+const beforeImg = $('compare-before-img');
+const handle = $('slider-handle');
+let sliderPct = 50;
+
+function syncCompareWidth() {
+  const w = sliderContainer.getBoundingClientRect().width;
+  if (w > 0) afterImg.style.width = `${w}px`;
+}
+function setSlider(pct) {
+  sliderPct = Math.max(0, Math.min(100, pct));
+  afterLayer.style.width = `${sliderPct}%`;
+  handle.style.left = `${sliderPct}%`;
+  sliderContainer.setAttribute('aria-valuenow', String(Math.round(sliderPct)));
+  sliderContainer.setAttribute('aria-valuetext', `${Math.round(sliderPct)}% graded`);
+  syncCompareWidth();
+}
+function updateSliderFromX(x) {
+  const rect = sliderContainer.getBoundingClientRect();
+  if (rect.width > 0) setSlider(((x - rect.left) / rect.width) * 100);
+}
+let dragging = false;
+sliderContainer.addEventListener('pointerdown', (e) => { dragging = true; sliderContainer.setPointerCapture?.(e.pointerId); updateSliderFromX(e.clientX); });
+sliderContainer.addEventListener('pointermove', (e) => { if (dragging) updateSliderFromX(e.clientX); });
+['pointerup', 'pointercancel'].forEach(t => sliderContainer.addEventListener(t, () => { dragging = false; }));
+
+// Reliable width sync: now, on load, per image (incl. cached), on resize, on container resize, after fonts
+[beforeImg, afterImg].forEach(img => { img.addEventListener('load', syncCompareWidth); if (img.complete) syncCompareWidth(); });
+window.addEventListener('resize', syncCompareWidth);
+window.addEventListener('load', syncCompareWidth);
+if ('ResizeObserver' in window) new ResizeObserver(syncCompareWidth).observe(sliderContainer);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncCompareWidth);
+syncCompareWidth();
+
+// Scene switcher
+const sceneButtons = document.querySelectorAll('.grade-sample-btn');
+sceneButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    beforeImg.src = button.dataset.before;
+    afterImg.src = button.dataset.after;
+    $('before-label').textContent = button.dataset.beforeLabel || 'Before';
+    $('meta-profile').textContent = button.dataset.profile;
+    $('meta-pipeline').innerHTML = button.dataset.pipeline;
+    syncCompareWidth();
+    requestAnimationFrame(syncCompareWidth);
+    sceneButtons.forEach(b => {
+      const on = b === button;
+      b.classList.toggle('bg-cinema-accent', on);
+      b.classList.toggle('text-black', on);
+      b.classList.toggle('bg-cinema-border/50', !on);
+      b.classList.toggle('text-cinema-textMuted', !on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+  });
+});
+
+/* ---------- Contact: copy email, direct links, form ---------- */
+$('email-link').href = `mailto:${CONTACT_EMAIL}`;
+$('email-text').textContent = CONTACT_EMAIL;
+
+$('copy-email-btn').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(CONTACT_EMAIL);
+  } catch (err) {
+    const t = document.createElement('textarea');
+    t.value = CONTACT_EMAIL; t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); } catch (_) { showToast('Could not copy. Please copy the email manually.', true); t.remove(); return; }
+    t.remove();
+  }
+  showToast(`Email copied: ${CONTACT_EMAIL}`);
+});
+
+const contactForm = $('contact-form');
+const contactSubmit = $('contact-submit');
+contactForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(contactForm).entries());
+  // Honeypot FIRST: bots trigger no Web3Forms request, no Telegram message and see no toast
+  if (data.botcheck) return;
+
+  if (WEB3FORMS_ACCESS_KEY === 'YOUR_ACCESS_KEY_HERE') {
+    showToast('Contact form is not connected yet. Please add the access key.', true);
+    return;
+  }
+
+  const emailPayload = {
+    ...data,
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject: `New portfolio enquiry: ${data.inquiry_type} (from ${data.name})`,
+    from_name: 'Portfolio Website',
+    replyto: data.email
+  };
+  const telegramText =
+    `📩 New Portfolio Enquiry\n\n` +
+    `Name: ${data.name}\n` +
+    `Email: ${data.email}\n` +
+    `Inquiry Type: ${data.inquiry_type}\n` +
+    `Message: ${String(data.message || '').slice(0, 3500)}`;
+
+  const sendEmail = fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(emailPayload)
+  }).then(r => r.json()).then(r => r.success === true);
+
+  const sendTelegram = fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: TELEGRAM_CHAT_ID, text: telegramText })
+  }).then(r => r.json()).then(r => r.ok === true);
+
+  const originalHTML = contactSubmit.innerHTML;
+  contactSubmit.disabled = true;
+  contactSubmit.textContent = 'Sending...';
+  try {
+    // Both run at the same time; one failing never blocks the other
+    const [emailRes, telegramRes] = await Promise.allSettled([sendEmail, sendTelegram]);
+    const emailOk = emailRes.status === 'fulfilled' && emailRes.value;
+    const telegramOk = telegramRes.status === 'fulfilled' && telegramRes.value;
+    if (emailOk || telegramOk) {
+      contactForm.reset();
+      showToast('Thank you! Your enquiry has been sent. I will reply soon.');
+    } else {
+      showToast('Something went wrong. Please try again.', true);
+    }
+  } finally {
+    contactSubmit.disabled = false;
+    contactSubmit.innerHTML = originalHTML;
+    lucide.createIcons();
+  }
+});
+
+/* ---------- ONE keyboard handler ---------- */
+const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select,textarea,iframe,[tabindex]:not([tabindex="-1"])';
+function topLayer() {
+  if (isOpen(lightbox)) return lightbox;
+  if (isOpen(showreelModal)) return showreelModal;
+  if (isOpen(modal)) return modal;
+  return null;
+}
+function trapTab(e, layer) {
+  const items = Array.from(layer.querySelectorAll(FOCUSABLE)).filter(el => el.getClientRects().length > 0);
+  if (!items.length) { e.preventDefault(); return; }
+  const first = items[0], last = items[items.length - 1], active = document.activeElement;
+  if (!layer.contains(active)) { e.preventDefault(); first.focus(); }
+  else if (e.shiftKey && active === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+}
+
+document.addEventListener('keydown', (e) => {
+  const active = document.activeElement;
+  const typing = active && /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName);
+
+  // Enter / Space on focusable images
+  if ((e.key === 'Enter' || e.key === ' ') && active && active.matches('.photo-slide, .still-thumb')) {
+    e.preventDefault(); active.click(); return;
+  }
+
+  // Escape: lightbox -> showreel -> project modal -> mobile menu
+  if (e.key === 'Escape') {
+    if (isOpen(lightbox)) { closeStill(); return; }
+    if (isOpen(showreelModal)) { closeShowreel(); return; }
+    if (isOpen(modal)) { closeModal(); return; }
+    if (!mobileMenu.classList.contains('hidden')) { closeMobileMenu(true); return; }
+    return;
+  }
+
+  // Focus trap for whichever overlay is on top
+  if (e.key === 'Tab') {
+    const layer = topLayer();
+    if (layer) trapTab(e, layer);
+    return;
+  }
+
+  // Arrow keys: lightbox -> photo carousel in modal -> color slider -> works carousel
+  if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !typing && !e.altKey && !e.ctrlKey && !e.metaKey) {
+    const dir = e.key === 'ArrowLeft' ? -1 : 1;
+    if (isOpen(lightbox)) { e.preventDefault(); stepLightbox(dir); return; }
+    if (isOpen(modal)) { if (carouselCount) { e.preventDefault(); goToSlide(carouselIndex + dir); } return; }
+    if (isOpen(showreelModal)) return;
+    if (active === sliderContainer) { e.preventDefault(); setSlider(sliderPct + dir * (e.shiftKey ? 10 : 2)); return; }
+    if (viewMode === 'carousel' && worksStage.contains(active)) { e.preventDefault(); goToWork(worksIndex + dir, true); return; }
+  }
+  if ((e.key === 'Home' || e.key === 'End') && active === sliderContainer) {
+    e.preventDefault(); setSlider(e.key === 'Home' ? 0 : 100);
+  }
+});
+
+/* ---------- Init ---------- */
+buildFilters();
+lucide.createIcons();
+renderProjects('all');
+setView('carousel');
+window.addEventListener('load', () => { lucide.createIcons(); layoutWorks(); syncCompareWidth(); });
+</script>
 </body>
 </html>
