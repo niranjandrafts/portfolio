@@ -99,57 +99,36 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 <main id="main">
 
 <!-- HERO / ABOUT -->
-<section id="about" class="relative pt-28 pb-16 md:pt-36 md:pb-24 border-b border-cinema-border/50 bg-gradient-to-b from-cinema-card/30 via-cinema-base to-cinema-base">
+<section id="about" class="relative pt-24 pb-10 md:pt-36 md:pb-24 border-b border-cinema-border/50 bg-gradient-to-b from-cinema-card/30 via-cinema-base to-cinema-base">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="bg-cinema-card/80 border border-cinema-border rounded-3xl p-4 sm:p-10 shadow-2xl backdrop-blur-sm">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
         <div class="lg:col-span-5 relative">
-          <div class="portrait-wrap relative rounded-2xl overflow-hidden border border-cinema-border">
+          <div class="portrait-wrap relative rounded-2xl overflow-hidden border border-cinema-border w-40 mx-auto sm:w-56 lg:w-full">
             <!-- Hero image stays eager (no lazy loading) -->
-            <img src="img/Profile Picture.jpg" alt="Niranjan C S, filmmaker and colorist" fetchpriority="high" decoding="async" class="portrait w-full aspect-[4/5] object-cover">
+            <img src="img/Profile Picture.jpg" alt="Niranjan C S, filmmaker and colorist" fetchpriority="high" decoding="async" class="portrait w-full aspect-square lg:aspect-[4/5] object-cover object-top">
             <div class="vignette pointer-events-none absolute inset-0"></div>
-            <div class="absolute bottom-2 inset-x-2 p-2 sm:bottom-4 sm:inset-x-4 sm:p-4 bg-black/85 backdrop-blur-md border border-cinema-border/80 rounded-lg sm:rounded-xl">
-              <div class="hidden sm:block text-[11px] uppercase tracking-wider text-cinema-textMuted font-mono mb-1">Core Specializations</div>
-              <p class="text-[11px] leading-tight sm:text-xs font-medium text-white flex flex-wrap gap-x-1 gap-y-0.5 sm:gap-1.5">
-                <span class="text-cinema-accent">Direction</span> •
-                <span class="text-white">Cinematography</span> •
-                <span class="text-cinema-accent">Color Grading</span> •
-                <span class="text-white">Editing</span> •
-                <span class="text-cinema-accent">Photography</span>
-              </p>
-            </div>
           </div>
         </div>
 
-        <div class="lg:col-span-7 space-y-6">
+        <div class="lg:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left">
           <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight font-display">
             Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cinema-accent via-amber-200 to-yellow-500">Niranjan C S</span>.
           </h1>
 
-          <h2 class="text-lg font-medium text-cinema-textMuted leading-relaxed">
-            Filmmaker specializing in <span class="text-white font-semibold">Cinematography, Editing, Color Grading, and Technical Post-Production.</span> I craft visual narratives across short films, music videos, commercial reels, and photo essays.
+          <h2 class="text-base sm:text-lg font-medium text-cinema-textMuted leading-relaxed">
+            Filmmaker and colorist: <span class="text-white font-semibold">cinematography, editing, color grading</span> and photography.
           </h2>
 
-          <p class="text-sm text-gray-300 leading-relaxed">
-            By combining creative direction with end-to-end DaVinci Resolve workflows, I maintain consistent visual intent from initial script breakdown and on-set lighting to final color and master delivery.</p>
-
-          <div class="pt-2 border-t border-cinema-border/60">
-            <div class="flex flex-wrap items-center gap-3 text-xs pt-4">
-              <span class="px-2.5 py-1 rounded bg-cinema-border text-cinema-accent font-mono">EDUCATION</span>
-              <!-- Replace [University Name] and [Graduation Year] -->
-              <span class="text-gray-200 font-medium">Bachelor of Visual Media &amp; Communication, [University Name], [Graduation Year]</span>
-            </div>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
-            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center gap-2 text-sm">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center justify-center gap-2 text-sm">
               <i data-lucide="film" class="w-4 h-4"></i> Explore Full Works
             </a>
-            <button type="button" id="showreel-btn" class="px-6 py-3 rounded-full border-2 border-cinema-accent text-cinema-accent font-semibold hover:bg-cinema-accent hover:text-black transition-colors flex items-center gap-2 text-sm">
+            <button type="button" id="showreel-btn" class="px-6 py-3 rounded-full border-2 border-cinema-accent text-cinema-accent font-semibold hover:bg-cinema-accent hover:text-black transition-colors flex items-center justify-center gap-2 text-sm">
               <i data-lucide="play" class="w-4 h-4 fill-current"></i> Watch Showreel
             </button>
-            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center gap-2 text-sm border border-cinema-border">
+            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center justify-center gap-2 text-sm border border-cinema-border">
               <i data-lucide="mail" class="w-4 h-4"></i> Contact / Hire Me
             </a>
           </div>
@@ -296,11 +275,12 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 
 <!-- CONTACT -->
 <section id="contact" class="py-20 bg-cinema-card/40 border-t border-cinema-border">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
     <h2 class="text-3xl font-bold text-white font-display mb-4">Let's Collaborate on Your Next Film</h2>
-    <p class="text-cinema-textMuted text-sm max-w-xl mx-auto mb-10">Available for directing, cinematography gigs, short film editing, and DaVinci Resolve color grading projects.</p>
+    <p class="text-cinema-textMuted text-sm max-w-xl mx-auto mb-8">Available for directing, cinematography gigs, short film editing, and DaVinci Resolve color grading projects.</p>
 
-    <form id="contact-form" class="space-y-4 text-left max-w-xl mx-auto bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8 shadow-xl">
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-start">
+    <form id="contact-form" class="lg:col-span-3 order-last lg:order-first space-y-4 text-left bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8 shadow-xl">
       <!-- Spam trap: real visitors never see or fill this -->
       <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -335,7 +315,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
     </form>
 
     <!-- Direct contact. Edit CONTACT_EMAIL in the script config -->
-    <div class="max-w-xl mx-auto mt-6 bg-cinema-card/60 border border-cinema-border rounded-2xl p-5 sm:p-6 text-left space-y-4">
+    <div class="lg:col-span-2 order-first lg:order-last bg-cinema-card/60 border border-cinema-border rounded-2xl p-5 sm:p-6 text-left space-y-4">
       <h3 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono">Prefer to reach out directly?</h3>
       <div class="flex flex-wrap items-center gap-3">
         <a id="email-link" href="#" class="inline-flex items-center gap-2 text-sm text-white hover:text-cinema-accent transition-colors"><i data-lucide="mail" class="w-4 h-4 text-cinema-accent"></i> <span id="email-text"></span></a>
@@ -344,6 +324,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
       <div class="flex flex-wrap items-center gap-3">
         <a href="https://www.instagram.com/niranjandrafts/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-white hover:text-cinema-accent transition-colors"><i data-lucide="instagram" class="w-4 h-4 text-cinema-accent"></i> Message on Instagram</a>
       </div>
+    </div>
     </div>
 
     <div class="flex justify-center gap-6 mt-12 pt-8 border-t border-cinema-border/40 text-cinema-textMuted">
