@@ -112,12 +112,12 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
             </h1>
 
             <h2 class="text-base sm:text-lg font-medium text-cinema-textMuted leading-relaxed">
-              Self Taught Filmmaker : <span class="text-white font-semibold">Cinematographer, editor, colorist. </span>
+              Self Taught Filmmaker : <span class="text-white font-semibold">Cinematographer, editor & colorist. </span>
             </h2>
           </div>
 
           <!-- 2. Showreel Thumbnail Preview -->
-          <div class="max-w-md mx-auto lg:mx-0">
+          <div class="w-full max-w-md mx-auto lg:max-w-none lg:mx-0">
             <button type="button" id="showreel-btn" aria-label="Play Showreel" class="group relative w-full aspect-video rounded-2xl overflow-hidden border border-cinema-border hover:border-cinema-accent/80 bg-black shadow-xl transition-all duration-300 text-left block focus-visible:ring-2 focus-visible:ring-cinema-accent">
               <img id="showreel-thumb-img" src="img/Thumbnails/SR.jpg" alt="Niranjan C S Cinematography Showreel Thumbnail" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
               
@@ -145,11 +145,11 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
           </div>
 
           <!-- 3. Action Buttons Below Thumbnail -->
-          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-1">
-            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center justify-center gap-2 text-sm">
+          <div class="w-full max-w-md mx-auto lg:max-w-none lg:mx-0 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-1">
+            <a href="#works" class="flex-1 px-6 py-3.5 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center justify-center gap-2 text-sm whitespace-nowrap">
               <i data-lucide="film" class="w-4 h-4"></i> Explore Full Works
             </a>
-            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center justify-center gap-2 text-sm border border-cinema-border">
+            <a href="#contact" class="flex-1 px-6 py-3.5 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center justify-center gap-2 text-sm border border-cinema-border whitespace-nowrap">
               <i data-lucide="mail" class="w-4 h-4"></i> Contact / Hire Me
             </a>
           </div>
@@ -422,7 +422,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 /* =====================  CONFIG: EDIT THESE  ===================== */
 const CONTACT_EMAIL = 'niranjancs006@gmail.com';        // TODO: your real email
 const SHOWREEL_URL = 'https://www.youtube.com/embed/YDvflUKptTM';
-const SHOWREEL_THUMBNAIL = 'img/Thumbnails/HS thumbnail .jpg'; // Swap with your custom showreel cover image
+const SHOWREEL_THUMBNAIL = 'img/Thumbnails/SR.jpg'; // Swap with your custom showreel cover image
 const WEB3FORMS_ACCESS_KEY = 'f44becde-ac77-4774-bf28-0f01db5d4e75';
 // Telegram instant alerts for new enquiries
 const TELEGRAM_BOT_TOKEN = '9083825358:AAF3zaWpX_SoltbUjooBNqvNQjTqa911zS4';
