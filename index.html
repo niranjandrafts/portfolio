@@ -47,13 +47,6 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 .slider-handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background-color: #E5A93C; cursor: ew-resize; transform: translateX(-50%); z-index: 20; pointer-events: none; }
 .slider-button { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background-color: #E5A93C; color: #0B0C10; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 12px rgba(229, 169, 60, 0.6); }
 #compare-slider:focus-visible { outline-offset: 3px; }
-/* Portrait: B&W only where hover exists; touch screens always see colour */
-.vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.5) 100%); transition: opacity .7s; }
-@media (hover: hover) and (pointer: fine) {
-  .portrait { filter: grayscale(1); transition: filter .7s; }
-  .portrait-wrap:hover .portrait { filter: none; }
-  .portrait-wrap:hover .vignette { opacity: 0; }
-}
 .work-active { border-color: #E5A93C !important; box-shadow: 0 0 0 1px #E5A93C, 0 18px 50px -12px rgba(229,169,60,.4); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
@@ -99,57 +92,64 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 <main id="main">
 
 <!-- HERO / ABOUT -->
-<section id="about" class="relative pt-28 pb-16 md:pt-36 md:pb-24 border-b border-cinema-border/50 bg-gradient-to-b from-cinema-card/30 via-cinema-base to-cinema-base">
+<section id="about" class="relative pt-24 pb-10 md:pt-36 md:pb-24 border-b border-cinema-border/50 bg-gradient-to-b from-cinema-card/30 via-cinema-base to-cinema-base">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="bg-cinema-card/80 border border-cinema-border rounded-3xl p-4 sm:p-10 shadow-2xl backdrop-blur-sm">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
         <div class="lg:col-span-5 relative">
-          <div class="portrait-wrap relative rounded-2xl overflow-hidden border border-cinema-border">
+          <div class="relative rounded-2xl overflow-hidden border border-cinema-border w-40 mx-auto sm:w-56 lg:w-full">
             <!-- Hero image stays eager (no lazy loading) -->
-            <img src="img/Profile Picture.jpg" alt="Niranjan C S, filmmaker and colorist" fetchpriority="high" decoding="async" class="portrait w-full aspect-[4/5] object-cover">
-            <div class="vignette pointer-events-none absolute inset-0"></div>
-            <div class="absolute bottom-2 inset-x-2 p-2 sm:bottom-4 sm:inset-x-4 sm:p-4 bg-black/85 backdrop-blur-md border border-cinema-border/80 rounded-lg sm:rounded-xl">
-              <div class="hidden sm:block text-[11px] uppercase tracking-wider text-cinema-textMuted font-mono mb-1">Core Specializations</div>
-              <p class="text-[11px] leading-tight sm:text-xs font-medium text-white flex flex-wrap gap-x-1 gap-y-0.5 sm:gap-1.5">
-                <span class="text-cinema-accent">Direction</span> •
-                <span class="text-white">Cinematography</span> •
-                <span class="text-cinema-accent">Color Grading</span> •
-                <span class="text-white">Editing</span> •
-                <span class="text-cinema-accent">Photography</span>
-              </p>
-            </div>
+            <img src="img/Profile Picture.jpg" alt="Niranjan C S, filmmaker and colorist" fetchpriority="high" decoding="async" class="w-full aspect-square lg:aspect-[4/5] object-cover object-top">
           </div>
         </div>
 
-        <div class="lg:col-span-7 space-y-6">
-          <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight font-display">
-            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cinema-accent via-amber-200 to-yellow-500">Niranjan C S</span>.
-          </h1>
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left">
+          <!-- 1. Small Bio -->
+          <div class="space-y-2 sm:space-y-3">
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight font-display">
+              Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cinema-accent via-amber-200 to-yellow-500">Niranjan C S</span>.
+            </h1>
 
-          <h2 class="text-lg font-medium text-cinema-textMuted leading-relaxed">
-            Filmmaker specializing in <span class="text-white font-semibold">Cinematography, Editing, Color Grading, and Technical Post-Production.</span> I craft visual narratives across short films, music videos, commercial reels, and photo essays.
-          </h2>
-
-          <p class="text-sm text-gray-300 leading-relaxed">
-            By combining creative direction with end-to-end DaVinci Resolve workflows, I maintain consistent visual intent from initial script breakdown and on-set lighting to final color and master delivery.</p>
-
-          <div class="pt-2 border-t border-cinema-border/60">
-            <div class="flex flex-wrap items-center gap-3 text-xs pt-4">
-              <span class="px-2.5 py-1 rounded bg-cinema-border text-cinema-accent font-mono">EDUCATION</span>
-              <!-- Replace [University Name] and [Graduation Year] -->
-              <span class="text-gray-200 font-medium">Bachelor of Visual Media &amp; Communication, [University Name], [Graduation Year]</span>
-            </div>
+            <h2 class="text-base sm:text-lg font-medium text-cinema-textMuted leading-relaxed">
+              Self Taught Filmmaker : <span class="text-white font-semibold">Cinematographer, editor, colorist. </span>
+            </h2>
           </div>
 
-          <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
-            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center gap-2 text-sm">
+          <!-- 2. Showreel Thumbnail Preview -->
+          <div class="max-w-md mx-auto lg:mx-0">
+            <button type="button" id="showreel-btn" aria-label="Play Showreel" class="group relative w-full aspect-video rounded-2xl overflow-hidden border border-cinema-border hover:border-cinema-accent/80 bg-black shadow-xl transition-all duration-300 text-left block focus-visible:ring-2 focus-visible:ring-cinema-accent">
+              <img id="showreel-thumb-img" src="img/Thumbnails/SR.jpg" alt="Niranjan C S Cinematography Showreel Thumbnail" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+              
+              <!-- Subtle dark gradient overlay -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
+
+              <!-- Center Play Button -->
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-cinema-accent text-black flex items-center justify-center shadow-lg shadow-cinema-accent/30 group-hover:scale-110 group-hover:bg-cinema-accentHover transition-all duration-300">
+                  <i data-lucide="play" class="w-5 h-5 sm:w-6 sm:h-6 fill-current ml-0.5"></i>
+                </div>
+              </div>
+
+              <!-- Bottom Label Bar -->
+              <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between">
+                <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-white tracking-wide">
+                  <span class="w-2 h-2 rounded-full bg-cinema-accent animate-pulse"></span>
+                  Watch Showreel
+                </span>
+                <span class="px-2 py-0.5 rounded bg-black/75 border border-white/10 text-[11px] font-mono text-cinema-textMuted">
+                  2026
+                </span>
+              </div>
+            </button>
+          </div>
+
+          <!-- 3. Action Buttons Below Thumbnail -->
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-1">
+            <a href="#works" class="px-6 py-3 rounded-full bg-cinema-accent text-black font-semibold hover:bg-cinema-accentHover transition-colors shadow-lg shadow-cinema-accent/20 flex items-center justify-center gap-2 text-sm">
               <i data-lucide="film" class="w-4 h-4"></i> Explore Full Works
             </a>
-            <button type="button" id="showreel-btn" class="px-6 py-3 rounded-full border-2 border-cinema-accent text-cinema-accent font-semibold hover:bg-cinema-accent hover:text-black transition-colors flex items-center gap-2 text-sm">
-              <i data-lucide="play" class="w-4 h-4 fill-current"></i> Watch Showreel
-            </button>
-            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center gap-2 text-sm border border-cinema-border">
+            <a href="#contact" class="px-6 py-3 rounded-full bg-cinema-border text-white font-semibold hover:bg-cinema-border/80 transition-colors flex items-center justify-center gap-2 text-sm border border-cinema-border">
               <i data-lucide="mail" class="w-4 h-4"></i> Contact / Hire Me
             </a>
           </div>
@@ -284,11 +284,11 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 
       <div class="flex flex-wrap items-start gap-2 px-2 pb-2 text-xs text-cinema-textMuted border-t border-cinema-border/50 pt-3">
         <span class="py-1.5 mr-1">Scene:</span>
-        <button type="button" aria-pressed="true" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-accent text-black font-medium transition-all" data-before="img/Colorgrade/E2.jpg" data-after="img/Colorgrade/E1.jpg" data-before-label="S-Log3" data-profile="Sony S-Log3" data-pipeline="S-Log3 → Kodak 2383 Print (Resolve)">S-Log3 → Kodak 2383 Print</button>
-        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/D2.jpg" data-after="img/Colorgrade/D1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Warm Skin &amp; Highlight Roll-off (Resolve)">HLG3 → Warm Skin &amp; Highlight Roll-off</button>
-        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/C2.jpg" data-after="img/Colorgrade/C1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Moody Teal &amp; Tungsten (Resolve)">HLG3 → Moody Teal &amp; Tungsten</button>
-        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/B2.jpg" data-after="img/Colorgrade/B1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Natural Daylight Contrast (Resolve)">HLG3 → Natural Daylight Contrast</button>
-        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/A2.jpg" data-after="img/Colorgrade/A1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Soft Film Halation (Resolve)">HLG3 → Soft Film Halation</button>
+        <button type="button" aria-pressed="true" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-accent text-black font-medium transition-all" data-before="img/Colorgrade/E2.jpg" data-after="img/Colorgrade/E1.jpg" data-before-label="S-Log3" data-profile="Sony S-Log3" data-pipeline="S-Log3 → Kodak 2383 Print (Resolve)">A</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/D2.jpg" data-after="img/Colorgrade/D1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Warm Skin &amp; Highlight Roll-off (Resolve)">B</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/C2.jpg" data-after="img/Colorgrade/C1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Moody Teal &amp; Tungsten (Resolve)">C</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/B2.jpg" data-after="img/Colorgrade/B1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Natural Daylight Contrast (Resolve)">D</button>
+        <button type="button" aria-pressed="false" class="grade-sample-btn px-3 py-1.5 rounded bg-cinema-border/50 text-cinema-textMuted hover:text-white transition-all" data-before="img/Colorgrade/A2.jpg" data-after="img/Colorgrade/A1.jpg" data-before-label="HLG3" data-profile="Sony HLG3" data-pipeline="HLG3 → Soft Film Halation (Resolve)">E</button>
       </div>
     </div>
   </div>
@@ -296,11 +296,12 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 
 <!-- CONTACT -->
 <section id="contact" class="py-20 bg-cinema-card/40 border-t border-cinema-border">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
     <h2 class="text-3xl font-bold text-white font-display mb-4">Let's Collaborate on Your Next Film</h2>
-    <p class="text-cinema-textMuted text-sm max-w-xl mx-auto mb-10">Available for directing, cinematography gigs, short film editing, and DaVinci Resolve color grading projects.</p>
+    <p class="text-cinema-textMuted text-sm max-w-xl mx-auto mb-8">Available for directing, cinematography gigs, short film editing, and DaVinci Resolve color grading projects.</p>
 
-    <form id="contact-form" class="space-y-4 text-left max-w-xl mx-auto bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8 shadow-xl">
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-start">
+    <form id="contact-form" class="lg:col-span-3 order-last lg:order-first space-y-4 text-left bg-cinema-card/60 border border-cinema-border rounded-2xl p-6 sm:p-8 shadow-xl">
       <!-- Spam trap: real visitors never see or fill this -->
       <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -335,7 +336,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
     </form>
 
     <!-- Direct contact. Edit CONTACT_EMAIL in the script config -->
-    <div class="max-w-xl mx-auto mt-6 bg-cinema-card/60 border border-cinema-border rounded-2xl p-5 sm:p-6 text-left space-y-4">
+    <div class="lg:col-span-2 order-first lg:order-last bg-cinema-card/60 border border-cinema-border rounded-2xl p-5 sm:p-6 text-left space-y-4">
       <h3 class="text-xs uppercase tracking-wider text-cinema-textMuted font-mono">Prefer to reach out directly?</h3>
       <div class="flex flex-wrap items-center gap-3">
         <a id="email-link" href="#" class="inline-flex items-center gap-2 text-sm text-white hover:text-cinema-accent transition-colors"><i data-lucide="mail" class="w-4 h-4 text-cinema-accent"></i> <span id="email-text"></span></a>
@@ -344,6 +345,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
       <div class="flex flex-wrap items-center gap-3">
         <a href="https://www.instagram.com/niranjandrafts/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-white hover:text-cinema-accent transition-colors"><i data-lucide="instagram" class="w-4 h-4 text-cinema-accent"></i> Message on Instagram</a>
       </div>
+    </div>
     </div>
 
     <div class="flex justify-center gap-6 mt-12 pt-8 border-t border-cinema-border/40 text-cinema-textMuted">
@@ -420,6 +422,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offs
 /* =====================  CONFIG: EDIT THESE  ===================== */
 const CONTACT_EMAIL = 'niranjancs006@gmail.com';        // TODO: your real email
 const SHOWREEL_URL = 'https://www.youtube.com/embed/YDvflUKptTM';
+const SHOWREEL_THUMBNAIL = 'img/Thumbnails/HS thumbnail .jpg'; // Swap with your custom showreel cover image
 const WEB3FORMS_ACCESS_KEY = 'f44becde-ac77-4774-bf28-0f01db5d4e75';
 // Telegram instant alerts for new enquiries
 const TELEGRAM_BOT_TOKEN = '9083825358:AAF3zaWpX_SoltbUjooBNqvNQjTqa911zS4';
@@ -968,6 +971,9 @@ $('stills-next').addEventListener('click', (e) => { e.stopPropagation(); stepLig
 $('stills-close').addEventListener('click', (e) => { e.stopPropagation(); closeStill(); });
 
 /* ---------- Showreel ---------- */
+if ($('showreel-thumb-img') && SHOWREEL_THUMBNAIL) {
+  $('showreel-thumb-img').src = SHOWREEL_THUMBNAIL;
+}
 function openShowreel() {
   showreelTrigger = document.activeElement;
   const url = toEmbedUrl(SHOWREEL_URL);
@@ -1096,10 +1102,15 @@ contactForm.addEventListener('submit', async (e) => {
     replyto: data.email
   };
   const telegramText =
-    `📩 New Portfolio Enquiry\n\n` +
-    `Name: ${data.name}\n` +
-    `Email: ${data.email}\n` +
-    `Inquiry Type: ${data.inquiry_type}\n` +
+    `📩 New Portfolio Enquiry
+
+` +
+    `Name: ${data.name}
+` +
+    `Email: ${data.email}
+` +
+    `Inquiry Type: ${data.inquiry_type}
+` +
     `Message: ${String(data.message || '').slice(0, 3500)}`;
 
   const sendEmail = fetch('https://api.web3forms.com/submit', {
