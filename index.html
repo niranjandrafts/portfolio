@@ -1228,6 +1228,7 @@
       }
     ];
 
+    const brandLink = document.querySelector('.brand');
     const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
     const filterOrder = filterButtons.map(btn => btn.dataset.filter);
     const workItems = document.querySelectorAll('.work-item');
@@ -1260,8 +1261,14 @@
     let currentGallery = [];
     let currentGalleryIndex = 0;
     let isViewingPhoto = false;
+    let hasLightboxHistory = false;
 
-    function setActiveSection(filterName) {
+    // Initialize base browser history state so mobile hardware/gesture back stays within the site
+    if (!history.state || !history.state.view) {
+      history.replaceState({ view: 'archive', filter: 'all' }, '');
+    }
+
+    function applyFilterUI(filterName) {
       currentFilter = filterName;
       filterButtons.forEach(b => b.classList.toggle('active', b.dataset.filter === filterName));
 
@@ -1277,9 +1284,32 @@
       itemCountEl.textContent = `${String(visibleCount).padStart(2, '0')} ${visibleCount === 1 ? 'ENTRY' : 'ENTRIES'}`;
     }
 
+    function setActiveSection(filterName, pushHistory = true) {
+      if (filterName === currentFilter) return;
+      applyFilterUI(filterName);
+      if (pushHistory) {
+        if (filterName === 'all') {
+          history.pushState({ view: 'archive', filter: 'all' }, '');
+        } else {
+          history.pushState({ view: 'archive', filter: filterName }, '');
+        }
+      }
+    }
+
+    brandLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (lightbox.classList.contains('open')) {
+        requestCloseLightbox();
+      }
+      if (currentFilter !== 'all') {
+        setActiveSection('all', true);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        setActiveSection(btn.dataset.filter);
+        setActiveSection(btn.dataset.filter, true);
       });
     });
 
@@ -1309,11 +1339,11 @@
         if (deltaX < 0) {
           // Swipe left -> next section
           const nextIdx = (currentIdx + 1) % filterOrder.length;
-          setActiveSection(filterOrder[nextIdx]);
+          setActiveSection(filterOrder[nextIdx], true);
         } else {
           // Swipe right -> previous section
           const prevIdx = (currentIdx - 1 + filterOrder.length) % filterOrder.length;
-          setActiveSection(filterOrder[prevIdx]);
+          setActiveSection(filterOrder[prevIdx], true);
         }
       }
     }, { passive: true });
@@ -1364,7 +1394,7 @@
       }
     }
 
-    function populateLightbox(item, counterLabel, showNav) {
+    function populateLightbox(item, counterLabel, showNav, pushHistory = true) {
       seriesStrip.innerHTML = '';
       seriesDock.classList.add('hidden');
       currentGallery = item.gallery || [];
@@ -1420,29 +1450,63 @@
       lbGear.textContent = item.gear;
       lbYear.textContent = item.year;
 
+      const wasAlreadyOpen = lightbox.classList.contains('open');
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
+
+      if (pushHistory && !wasAlreadyOpen) {
+        history.pushState({ view: 'lightbox', filter: currentFilter }, '');
+        hasLightboxHistory = true;
+      }
     }
 
-    function openShowreel() {
+    function openShowreel(pushHistory = true) {
       isShowreelOpen = true;
-      populateLightbox(showreelItem, '00 / SHOWREEL', false);
+      populateLightbox(showreelItem, '00 / SHOWREEL', false, pushHistory);
     }
 
-    function openLightbox(index) {
+    function openLightbox(index, pushHistory = true) {
       isShowreelOpen = false;
       currentIndex = index;
       const item = archiveData[currentIndex];
-      populateLightbox(item, `${item.id} / ${String(archiveData.length).padStart(2, '0')}`, true);
+      populateLightbox(item, `${item.id} / ${String(archiveData.length).padStart(2, '0')}`, true, pushHistory);
     }
 
-    function closeLightbox() {
+    function closeLightboxUI() {
       lightbox.classList.remove('open');
       document.body.style.overflow = '';
       lbMediaBox.innerHTML = '';
       updatePhotoTapZones(false);
       isShowreelOpen = false;
+      hasLightboxHistory = false;
     }
+
+    function requestCloseLightbox() {
+      if (!lightbox.classList.contains('open')) return;
+      if (hasLightboxHistory) {
+        history.back();
+      } else {
+        closeLightboxUI();
+      }
+    }
+
+    // Intercept mobile hardware/gesture Back button via History API
+    window.addEventListener('popstate', (e) => {
+      if (lightbox.classList.contains('open')) {
+        closeLightboxUI();
+        if (e.state && e.state.filter && e.state.filter !== currentFilter) {
+          applyFilterUI(e.state.filter);
+        }
+        return;
+      }
+
+      if (e.state && e.state.view === 'archive') {
+        applyFilterUI(e.state.filter || 'all');
+      } else if (currentFilter !== 'all') {
+        applyFilterUI('all');
+        history.replaceState({ view: 'archive', filter: 'all' }, '');
+      }
+    });
 
     function stepLightbox(direction) {
       if (isShowreelOpen) return;
@@ -1452,7 +1516,7 @@
 
       const pos = visibleIndices.indexOf(currentIndex);
       const nextPos = (pos + direction + visibleIndices.length) % visibleIndices.length;
-      openLightbox(visibleIndices[nextPos]);
+      openLightbox(visibleIndices[nextPos], false);
     }
 
     // Track touch swipe on lightbox stage so swipe isn't followed by a duplicate click
@@ -1499,27 +1563,27 @@
       if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex + 1);
     });
 
-    showreelHero.addEventListener('click', openShowreel);
+    showreelHero.addEventListener('click', () => openShowreel(true));
     showreelHero.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        openShowreel();
+        openShowreel(true);
       }
     });
 
     workItems.forEach(item => {
       item.addEventListener('click', () => {
-        openLightbox(Number(item.dataset.index));
+        openLightbox(Number(item.dataset.index), true);
       });
     });
 
-    closeBtn.addEventListener('click', closeLightbox);
+    closeBtn.addEventListener('click', requestCloseLightbox);
     prevBtn.addEventListener('click', () => stepLightbox(-1));
     nextBtn.addEventListener('click', () => stepLightbox(1));
 
     document.addEventListener('keydown', (e) => {
       if (!lightbox.classList.contains('open')) return;
-      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'Escape') requestCloseLightbox();
       if (e.key === 'ArrowRight') {
         if (isViewingPhoto && currentGallery.length > 1) showGalleryPhoto(currentGalleryIndex + 1);
         else stepLightbox(1);
