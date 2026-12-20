@@ -317,41 +317,54 @@
       transform: translateY(0);
     }
 
-    /* Metadata Caption Below Frame — Left-Aligned */
+    /* Metadata Caption Below Frame — All Fields Left-Aligned */
     .item-meta {
-      padding: 0.85rem 1rem;
+      padding: 0.95rem 1rem;
       display: flex;
-      justify-content: space-between;
-      align-items: baseline;
+      flex-direction: column;
+      align-items: flex-start;
       text-align: left;
-      gap: 0.75rem;
+      gap: 0.35rem;
     }
 
     .item-title-group {
       display: flex;
       align-items: baseline;
       justify-content: flex-start;
+      width: 100%;
       min-width: 0;
     }
 
     .item-title {
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       font-weight: 400;
       color: var(--text);
       letter-spacing: -0.01em;
       text-align: left;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
-    .item-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
-      color: var(--muted);
+    .item-specs {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
       text-align: left;
-      white-space: nowrap;
-      flex-shrink: 0;
+      gap: 0.18rem;
+      width: 100%;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .item-specs span {
+      display: block;
+      text-align: left;
+      width: 100%;
+    }
+
+    .item-specs strong {
+      color: var(--text);
+      font-weight: 400;
     }
 
     /* Fullscreen Lightbox Modal (Desktop & Mobile) */
@@ -531,44 +544,57 @@
       border-color: var(--text);
     }
 
+    /* Lightbox Footer — Left-Aligned Title, Role, Format, Setup, Year */
     .lightbox-footer {
       flex-shrink: 0;
       border-top: 1px solid var(--border);
       padding: 0.85rem 1.5rem;
       background-color: var(--bg);
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      gap: 0.5rem;
     }
 
     .lb-title-wrap {
       display: flex;
       flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
       gap: 0.2rem;
-      max-width: 560px;
+      width: 100%;
     }
 
     .lb-title {
       font-size: 0.95rem;
       font-weight: 400;
       color: var(--text);
+      text-align: left;
     }
 
     .lb-logline {
       font-size: 0.75rem;
       color: var(--muted);
       line-height: 1.4;
+      text-align: left;
     }
 
     .lb-details {
       display: flex;
-      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-items: flex-start;
+      text-align: left;
+      gap: 0.45rem 1.5rem;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.7rem;
       color: var(--muted);
-      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .lb-details span {
+      text-align: left;
     }
 
     .lb-details span strong {
@@ -609,7 +635,7 @@
       border-bottom-color: var(--text);
     }
 
-    /* Mobile Phones: 1-Column Vertical Stack + Natural Thumbnail Aspect Ratios */
+    /* Mobile Phones: 1-Column Vertical Stack + Natural Thumbnail Aspect Ratios + Left-Aligned Metadata */
     @media (max-width: 768px) {
       header {
         padding: 0.85rem 1rem;
@@ -711,28 +737,22 @@
         object-fit: contain;
       }
 
-      /* Keep text alignment in the works to the left */
+      /* Keep alignment of title, role, format, etc. to the left */
       .item-meta {
-        padding: 0.75rem 0.85rem;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: baseline;
+        padding: 0.8rem 0.85rem;
+        flex-direction: column;
+        align-items: flex-start;
         text-align: left;
-        gap: 0.5rem;
-      }
-
-      .item-title-group {
-        justify-content: flex-start;
-        min-width: 0;
+        gap: 0.3rem;
       }
 
       .item-title {
-        font-size: 0.85rem;
+        font-size: 0.88rem;
         text-align: left;
       }
 
-      .item-sub {
-        font-size: 0.68rem;
+      .item-specs {
+        font-size: 0.65rem;
         text-align: left;
       }
 
@@ -772,20 +792,24 @@
         margin-left: auto;
       }
 
+      /* Lightbox Footer Left-Aligned on Mobile as well */
       .lightbox-footer {
         padding: 0.75rem 1rem;
-        justify-content: flex-end;
-        text-align: right;
+        align-items: flex-start;
+        text-align: left;
       }
 
       .lb-title-wrap {
-        align-items: flex-end;
+        align-items: flex-start;
+        text-align: left;
         width: 100%;
       }
 
       .lb-details {
-        justify-content: flex-end;
-        gap: 0.85rem;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 0.25rem;
       }
 
       .lb-logline {
@@ -857,7 +881,7 @@
     <span id="itemCount">11 ENTRIES</span>
   </div>
 
-  <!-- 2. All Works Grid (3 Columns Desktop / 1 Column Mobile with Natural Thumbnail Aspect Ratios) -->
+  <!-- 2. All Works Grid (3 Columns Desktop / 1 Column Mobile with Left-Aligned Metadata) -->
   <main id="mainContent">
     <section class="contact-grid" id="archiveGrid" aria-label="Selected Works">
 
@@ -871,7 +895,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Battle of Dukes</h2>
           </div>
-          <span class="item-sub">SHORTFILM / 2026</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Direction / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>2.35:1 CinemaScope (5 mins 54 secs)</strong></span>
+            <span>SETUP: <strong>Sony A7M4 | Sony A7S3</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -885,7 +914,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Saree Reel — Mayura Designs</h2>
           </div>
-          <span class="item-sub">REEL / 2026</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>2.35:1 Reel (35 secs)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -899,7 +933,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Syndrone Polo Shirt Reel</h2>
           </div>
-          <span class="item-sub">REEL / 2026</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>4:3 Reel (20 secs)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -912,25 +951,17 @@
           <div class="item-title-group">
             <h2 class="item-title">Aldren</h2>
           </div>
-          <span class="item-sub">PHOTOGRAPH / 2026</span>
-        </div>
-      </article>
-
-      <!-- Diya -->
-      <article class="work-item" data-type="photograph" data-index="4">
-        <div class="frame-wrapper">
-          <img src="img/Diya1/C2.jpg" alt="Diya Portrait Series" loading="lazy" />
-        </div>
-        <div class="item-meta">
-          <div class="item-title-group">
-            <h2 class="item-title">Diya</h2>
+          <div class="item-specs">
+            <span>ROLE: <strong>Photography</strong></span>
+            <span>FORMAT: <strong>3:2 Original Frame (6 Photos)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
           </div>
-          <span class="item-sub">PHOTOGRAPH / 2026</span>
         </div>
       </article>
 
-      <!-- Arsha -->
-      <article class="work-item" data-type="photograph" data-index="5">
+      <!-- Arsha (Below Aldren) -->
+      <article class="work-item" data-type="photograph" data-index="4">
         <div class="frame-wrapper">
           <img src="img/Arsha1/Ar1.jpeg" alt="Arsha Portrait Series" loading="lazy" />
         </div>
@@ -938,7 +969,30 @@
           <div class="item-title-group">
             <h2 class="item-title">Arsha</h2>
           </div>
-          <span class="item-sub">PHOTOGRAPH / 2025</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Photography</strong></span>
+            <span>FORMAT: <strong>3:2 Original Frame (6 Photos)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8</strong></span>
+            <span>YEAR: <strong>2025</strong></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Diya (Below Arsha) -->
+      <article class="work-item" data-type="photograph" data-index="5">
+        <div class="frame-wrapper">
+          <img src="img/Diya1/C2.jpg" alt="Diya Portrait Series" loading="lazy" />
+        </div>
+        <div class="item-meta">
+          <div class="item-title-group">
+            <h2 class="item-title">Diya</h2>
+          </div>
+          <div class="item-specs">
+            <span>ROLE: <strong>Photography</strong></span>
+            <span>FORMAT: <strong>2.35:1 Anamorphic Frame (6 Photos)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -952,7 +1006,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Hridyam Sarees Ad Film</h2>
           </div>
-          <span class="item-sub">SHORTFILM / 2026</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Cinematography / Editing / Color</strong></span>
+            <span>FORMAT: <strong>1.90:1 DCI Full (02 mins 06 secs)</strong></span>
+            <span>SETUP: <strong>Sony a6700 — 50mm F1.8 | 24mm F1.4</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -966,7 +1025,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Chandra from DC Reimagined</h2>
           </div>
-          <span class="item-sub">REEL / 2026</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>2.35:1 Reel (30 secs)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -980,7 +1044,12 @@
           <div class="item-title-group">
             <h2 class="item-title">GoodFellas</h2>
           </div>
-          <span class="item-sub">REEL / 2026</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>4:3 Reel (39 secs)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — 50mm F1.8 | Tamron 17-35mm F2.8</strong></span>
+            <span>YEAR: <strong>2026</strong></span>
+          </div>
         </div>
       </article>
 
@@ -994,7 +1063,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Thedathe Music Video</h2>
           </div>
-          <span class="item-sub">MUSIC VIDEO / 2025</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Direction / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>4:3 Music Video (3 mins 53 secs)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — 50mm F1.8 | Tamron 17-35mm F2.8</strong></span>
+            <span>YEAR: <strong>2025</strong></span>
+          </div>
         </div>
       </article>
 
@@ -1008,7 +1082,12 @@
           <div class="item-title-group">
             <h2 class="item-title">Lokah Recreation</h2>
           </div>
-          <span class="item-sub">REEL / 2025</span>
+          <div class="item-specs">
+            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
+            <span>FORMAT: <strong>2.35:1 Reel (31 secs)</strong></span>
+            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
+            <span>YEAR: <strong>2025</strong></span>
+          </div>
         </div>
       </article>
 
@@ -1142,26 +1221,6 @@
       },
       {
         id: "05",
-        title: "Diya",
-        type: "photograph",
-        format: "2.35:1 Anamorphic Frame (6 Photos)",
-        role: "Photography",
-        gear: "Sony A6600 — Sony 50mm F1.8",
-        year: "2026",
-        logline: "A cinematic portrait photo series.",
-        poster: "img/Diya1/C2.jpg",
-        embedUrl: "",
-        gallery: [
-          "img/Diya1/C2.jpg",
-          "img/Diya1/C1.jpg",
-          "img/Diya1/C3.jpg",
-          "img/Diya1/C4.jpg",
-          "img/Diya1/C5.jpg",
-          "img/Diya1/C6.jpg"
-        ]
-      },
-      {
-        id: "06",
         title: "Arsha",
         type: "photograph",
         format: "3:2 Original Frame (6 Photos)",
@@ -1178,6 +1237,26 @@
           "img/Arsha1/Ar4.jpeg",
           "img/Arsha1/Ar6.jpeg",
           "img/Arsha1/Ar5.jpeg"
+        ]
+      },
+      {
+        id: "06",
+        title: "Diya",
+        type: "photograph",
+        format: "2.35:1 Anamorphic Frame (6 Photos)",
+        role: "Photography",
+        gear: "Sony A6600 — Sony 50mm F1.8",
+        year: "2026",
+        logline: "A cinematic portrait photo series.",
+        poster: "img/Diya1/C2.jpg",
+        embedUrl: "",
+        gallery: [
+          "img/Diya1/C2.jpg",
+          "img/Diya1/C1.jpg",
+          "img/Diya1/C3.jpg",
+          "img/Diya1/C4.jpg",
+          "img/Diya1/C5.jpg",
+          "img/Diya1/C6.jpg"
         ]
       },
       {
