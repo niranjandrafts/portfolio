@@ -441,7 +441,7 @@
       display: block;
     }
 
-    /* Left & Right Photo Navigation Buttons + Full-Height Half-Screen Click Zones */
+    /* Completely Invisible Full-Height Half-Screen Click/Tap Zones (No Overlay Pills) */
     .photo-tap-zone {
       position: absolute;
       top: 0;
@@ -452,43 +452,19 @@
       outline: none;
       z-index: 5;
       cursor: pointer;
-      display: flex;
-      align-items: center;
-      padding: 0 1.25rem;
       -webkit-tap-highlight-color: transparent;
     }
 
     .photo-tap-zone.left {
       left: 0;
-      justify-content: flex-start;
     }
 
     .photo-tap-zone.right {
       right: 0;
-      justify-content: flex-end;
     }
 
     .photo-tap-zone.hidden {
       display: none;
-    }
-
-    .photo-nav-pill {
-      background-color: rgba(17, 17, 17, 0.82);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      letter-spacing: 0.05em;
-      padding: 0.45rem 0.7rem;
-      pointer-events: none;
-      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .photo-tap-zone:hover .photo-nav-pill,
-    .photo-tap-zone:active .photo-nav-pill {
-      background-color: var(--text);
-      color: var(--bg);
-      border-color: var(--text);
     }
 
     /* Dedicated Docked Strip for Production Stills / Photo Series */
@@ -757,15 +733,6 @@
         padding: 0.25rem 0.5rem;
         opacity: 1;
         transform: none;
-      }
-
-      .photo-tap-zone {
-        padding: 0 0.65rem;
-      }
-
-      .photo-nav-pill {
-        padding: 0.4rem 0.55rem;
-        font-size: 0.65rem;
       }
 
       /* Lightbox controls grouped on the right for right-thumb reach */
@@ -1041,12 +1008,8 @@
     </div>
 
     <div class="lightbox-stage" id="lightboxStage">
-      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Next photograph">
-        <span class="photo-nav-pill">[&larr; NEXT]</span>
-      </button>
-      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Previous photograph">
-        <span class="photo-nav-pill">[PREV &rarr;]</span>
-      </button>
+      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Next photograph"></button>
+      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Previous photograph"></button>
       <div class="lightbox-media-box" id="lbMediaBox"></div>
     </div>
 
@@ -1523,7 +1486,7 @@
       }
     }, { passive: true });
 
-    // Click on left side of page -> next photo; click on right side -> previous photo
+    // Invisible left half click -> next photo; invisible right half click -> previous photo
     photoTapLeft.addEventListener('click', (e) => {
       e.stopPropagation();
       if (lbSwiped) { lbSwiped = false; return; }
