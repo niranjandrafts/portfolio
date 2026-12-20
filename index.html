@@ -317,27 +317,21 @@
       transform: translateY(0);
     }
 
-    /* Metadata Caption Below Frame */
+    /* Metadata Caption Below Frame — Left-Aligned */
     .item-meta {
       padding: 0.85rem 1rem;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      text-align: left;
       gap: 0.75rem;
     }
 
     .item-title-group {
       display: flex;
       align-items: baseline;
-      gap: 0.55rem;
+      justify-content: flex-start;
       min-width: 0;
-    }
-
-    .item-index {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
-      color: var(--muted);
-      flex-shrink: 0;
     }
 
     .item-title {
@@ -345,6 +339,7 @@
       font-weight: 400;
       color: var(--text);
       letter-spacing: -0.01em;
+      text-align: left;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -354,6 +349,7 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
       color: var(--muted);
+      text-align: left;
       white-space: nowrap;
       flex-shrink: 0;
     }
@@ -613,7 +609,7 @@
       border-bottom-color: var(--text);
     }
 
-    /* Mobile Phones: Right-Hand Thumb-Ergonomic Alignment + Distance Between Works */
+    /* Mobile Phones: Left-Aligned Text in Works + 0.5rem Spacing */
     @media (max-width: 768px) {
       header {
         padding: 0.85rem 1rem;
@@ -660,19 +656,24 @@
       }
 
       .showreel-overlay {
-        padding: 1rem;
+        padding: 0.85rem;
+        background: linear-gradient(to top, rgba(17, 17, 17, 0.55) 0%, transparent 45%, rgba(17, 17, 17, 0.35) 100%);
+      }
+
+      /* Remove bulky showreel title & subtitle on mobile so thumbnail stays clean */
+      .showreel-text-block {
+        display: none;
       }
 
       .showreel-bottom-meta {
-        flex-direction: column;
+        justify-content: flex-end;
         align-items: flex-end;
-        text-align: right;
-        gap: 0.65rem;
+        width: 100%;
       }
 
       .showreel-cta {
-        padding: 0.55rem 0.9rem;
-        font-size: 0.7rem;
+        padding: 0.5rem 0.85rem;
+        font-size: 0.68rem;
         align-self: flex-end;
       }
 
@@ -681,37 +682,40 @@
       }
 
       main {
-        padding: 1rem;
+        padding: 0.5rem;
       }
 
       .contact-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
+        gap: 0.5rem;
       }
 
       .frame-wrapper {
         aspect-ratio: 1 / 1;
       }
 
+      /* Keep text alignment in the works to the left */
       .item-meta {
-        padding: 0.65rem;
+        padding: 0.6rem;
         flex-direction: column;
-        align-items: flex-end;
-        text-align: right;
+        align-items: flex-start;
+        text-align: left;
         gap: 0.2rem;
       }
 
       .item-title-group {
         width: 100%;
-        justify-content: flex-end;
+        justify-content: flex-start;
       }
 
       .item-title {
         font-size: 0.78rem;
+        text-align: left;
       }
 
       .item-sub {
         font-size: 0.62rem;
+        text-align: left;
       }
 
       /* Play tag on bottom-right for effortless right-thumb tap */
@@ -819,7 +823,7 @@
           <span>2026</span>
         </div>
         <div class="showreel-bottom-meta">
-          <div>
+          <div class="showreel-text-block">
             <h1 class="showreel-title">Cinematography &amp; Color Showreel</h1>
             <p class="showreel-sub">DIRECTION — CINEMATOGRAPHY — EDITING — DAVINCI RESOLVE</p>
           </div>
@@ -836,10 +840,10 @@
   </div>
 
   <!-- 2. All Works Grid (3 Columns Desktop / 2 Columns Mobile) -->
-  <main>
+  <main id="mainContent">
     <section class="contact-grid" id="archiveGrid" aria-label="Selected Works">
 
-      <!-- 01: Battle of Dukes -->
+      <!-- Battle of Dukes -->
       <article class="work-item" data-type="short" data-index="0">
         <div class="frame-wrapper">
           <img src="img/Thumbnails/BOD thumbnail .jpg" alt="Battle of Dukes" loading="lazy" />
@@ -847,14 +851,13 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">01</span>
             <h2 class="item-title">Battle of Dukes</h2>
           </div>
           <span class="item-sub">SHORTFILM / 2026</span>
         </div>
       </article>
 
-      <!-- 02: Saree Reel for Mayura Designs -->
+      <!-- Saree Reel for Mayura Designs -->
       <article class="work-item" data-type="reel" data-index="1">
         <div class="frame-wrapper">
           <img src="img/Reel/R5.jpg" alt="Saree Reel for Mayura Designs" loading="lazy" />
@@ -862,14 +865,13 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">02</span>
             <h2 class="item-title">Saree Reel — Mayura Designs</h2>
           </div>
           <span class="item-sub">REEL / 2026</span>
         </div>
       </article>
 
-      <!-- 03: Syndrone Polo Shirt Reel -->
+      <!-- Syndrone Polo Shirt Reel -->
       <article class="work-item" data-type="reel" data-index="2">
         <div class="frame-wrapper">
           <img src="img/Reel/R1.jpg" alt="Syndrone Polo Shirt Reel" loading="lazy" />
@@ -877,56 +879,52 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">03</span>
             <h2 class="item-title">Syndrone Polo Shirt Reel</h2>
           </div>
           <span class="item-sub">REEL / 2026</span>
         </div>
       </article>
 
-      <!-- 04: Aldren -->
+      <!-- Aldren -->
       <article class="work-item" data-type="photograph" data-index="3">
         <div class="frame-wrapper">
           <img src="img/Aldren/AL1.jpg" alt="Aldren Portrait Series" loading="lazy" />
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">04</span>
             <h2 class="item-title">Aldren</h2>
           </div>
           <span class="item-sub">PHOTOGRAPH / 2026</span>
         </div>
       </article>
 
-      <!-- 05: Diya -->
+      <!-- Diya -->
       <article class="work-item" data-type="photograph" data-index="4">
         <div class="frame-wrapper">
           <img src="img/Diya1/C2.jpg" alt="Diya Portrait Series" loading="lazy" />
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">05</span>
             <h2 class="item-title">Diya</h2>
           </div>
           <span class="item-sub">PHOTOGRAPH / 2026</span>
         </div>
       </article>
 
-      <!-- 06: Arsha -->
+      <!-- Arsha -->
       <article class="work-item" data-type="photograph" data-index="5">
         <div class="frame-wrapper">
           <img src="img/Arsha1/Ar1.jpeg" alt="Arsha Portrait Series" loading="lazy" />
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">06</span>
             <h2 class="item-title">Arsha</h2>
           </div>
           <span class="item-sub">PHOTOGRAPH / 2025</span>
         </div>
       </article>
 
-      <!-- 07: Hridyam Sarees Ad Film -->
+      <!-- Hridyam Sarees Ad Film -->
       <article class="work-item" data-type="short" data-index="6">
         <div class="frame-wrapper">
           <img src="img/Thumbnails/HS thumbnail .jpg" alt="Hridyam Sarees Ad Film" loading="lazy" />
@@ -934,14 +932,13 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">07</span>
             <h2 class="item-title">Hridyam Sarees Ad Film</h2>
           </div>
           <span class="item-sub">SHORTFILM / 2026</span>
         </div>
       </article>
 
-      <!-- 08: Chandra from DC Reimagined -->
+      <!-- Chandra from DC Reimagined -->
       <article class="work-item" data-type="reel" data-index="7">
         <div class="frame-wrapper">
           <img src="img/Reel/R3.jpg" alt="Chandra from DC Reimagined" loading="lazy" />
@@ -949,14 +946,13 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">08</span>
             <h2 class="item-title">Chandra from DC Reimagined</h2>
           </div>
           <span class="item-sub">REEL / 2026</span>
         </div>
       </article>
 
-      <!-- 09: GoodFellas -->
+      <!-- GoodFellas -->
       <article class="work-item" data-type="reel" data-index="8">
         <div class="frame-wrapper">
           <img src="img/Reel/R2.jpg" alt="GoodFellas" loading="lazy" />
@@ -964,14 +960,13 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">09</span>
             <h2 class="item-title">GoodFellas</h2>
           </div>
           <span class="item-sub">REEL / 2026</span>
         </div>
       </article>
 
-      <!-- 10: Thedathe Music Video -->
+      <!-- Thedathe Music Video -->
       <article class="work-item" data-type="short" data-index="9">
         <div class="frame-wrapper">
           <img src="img/Thumbnails/Thedathe.jpg" alt="Thedathe Music Video" loading="lazy" />
@@ -979,14 +974,13 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">10</span>
             <h2 class="item-title">Thedathe Music Video</h2>
           </div>
           <span class="item-sub">MUSIC VIDEO / 2025</span>
         </div>
       </article>
 
-      <!-- 11: Lokah Recreation -->
+      <!-- Lokah Recreation -->
       <article class="work-item" data-type="reel" data-index="10">
         <div class="frame-wrapper">
           <img src="img/Reel/R4.jpg" alt="Lokah Recreation" loading="lazy" />
@@ -994,7 +988,6 @@
         </div>
         <div class="item-meta">
           <div class="item-title-group">
-            <span class="item-index">11</span>
             <h2 class="item-title">Lokah Recreation</h2>
           </div>
           <span class="item-sub">REEL / 2025</span>
@@ -1236,7 +1229,8 @@
       }
     ];
 
-    const filterButtons = document.querySelectorAll('.filter-btn');
+    const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+    const filterOrder = filterButtons.map(btn => btn.dataset.filter);
     const workItems = document.querySelectorAll('.work-item');
     const itemCountEl = document.getElementById('itemCount');
     const showreelHero = document.getElementById('showreelHero');
@@ -1267,24 +1261,62 @@
     let currentGalleryIndex = 0;
     let isViewingPhoto = false;
 
+    function setActiveSection(filterName) {
+      currentFilter = filterName;
+      filterButtons.forEach(b => b.classList.toggle('active', b.dataset.filter === filterName));
+
+      showreelHero.classList.toggle('hidden', currentFilter !== 'all');
+
+      let visibleCount = 0;
+      workItems.forEach(item => {
+        const matches = currentFilter === 'all' || item.dataset.type === currentFilter;
+        item.classList.toggle('hidden', !matches);
+        if (matches) visibleCount++;
+      });
+
+      itemCountEl.textContent = `${String(visibleCount).padStart(2, '0')} ${visibleCount === 1 ? 'ENTRY' : 'ENTRIES'}`;
+    }
+
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        filterButtons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentFilter = btn.dataset.filter;
-
-        showreelHero.classList.toggle('hidden', currentFilter !== 'all');
-
-        let visibleCount = 0;
-        workItems.forEach(item => {
-          const matches = currentFilter === 'all' || item.dataset.type === currentFilter;
-          item.classList.toggle('hidden', !matches);
-          if (matches) visibleCount++;
-        });
-
-        itemCountEl.textContent = `${String(visibleCount).padStart(2, '0')} ${visibleCount === 1 ? 'ENTRY' : 'ENTRIES'}`;
+        setActiveSection(btn.dataset.filter);
       });
     });
+
+    // Horizontal swipe gesture on main page to switch sections (All -> Shortfilms -> Reels -> Photographs)
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    document.addEventListener('touchstart', (e) => {
+      if (lightbox.classList.contains('open') || e.touches.length !== 1) return;
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+
+    document.addEventListener('touchend', (e) => {
+      if (lightbox.classList.contains('open') || !touchStartX) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const touchEndY = e.changedTouches[0].clientY;
+      const deltaX = touchEndX - touchStartX;
+      const deltaY = touchEndY - touchStartY;
+
+      touchStartX = 0;
+      touchStartY = 0;
+
+      // Require clear horizontal swipe (> 60px and dominant over vertical scroll)
+      if (Math.abs(deltaX) > 60 && Math.abs(deltaX) > Math.abs(deltaY) * 1.4) {
+        const currentIdx = filterOrder.indexOf(currentFilter);
+        if (deltaX < 0) {
+          // Swipe left -> next section
+          const nextIdx = (currentIdx + 1) % filterOrder.length;
+          setActiveSection(filterOrder[nextIdx]);
+        } else {
+          // Swipe right -> previous section
+          const prevIdx = (currentIdx - 1 + filterOrder.length) % filterOrder.length;
+          setActiveSection(filterOrder[prevIdx]);
+        }
+      }
+    }, { passive: true });
 
     function updatePhotoTapZones(show) {
       isViewingPhoto = show;
