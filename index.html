@@ -414,6 +414,7 @@
       justify-content: center;
       background-color: #050505;
       overflow: hidden;
+      touch-action: pan-y;
     }
 
     .lightbox-media-box {
@@ -440,7 +441,7 @@
       display: block;
     }
 
-    /* Invisible Left & Right Photo Tap/Click Zones */
+    /* Left & Right Photo Navigation Buttons + Full-Height Half-Screen Click Zones */
     .photo-tap-zone {
       position: absolute;
       top: 0;
@@ -451,21 +452,43 @@
       outline: none;
       z-index: 5;
       cursor: pointer;
+      display: flex;
+      align-items: center;
+      padding: 0 1.25rem;
       -webkit-tap-highlight-color: transparent;
     }
 
     .photo-tap-zone.left {
       left: 0;
-      cursor: w-resize;
+      justify-content: flex-start;
     }
 
     .photo-tap-zone.right {
       right: 0;
-      cursor: e-resize;
+      justify-content: flex-end;
     }
 
     .photo-tap-zone.hidden {
       display: none;
+    }
+
+    .photo-nav-pill {
+      background-color: rgba(17, 17, 17, 0.82);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.05em;
+      padding: 0.45rem 0.7rem;
+      pointer-events: none;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .photo-tap-zone:hover .photo-nav-pill,
+    .photo-tap-zone:active .photo-nav-pill {
+      background-color: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
     }
 
     /* Dedicated Docked Strip for Production Stills / Photo Series */
@@ -734,6 +757,15 @@
         padding: 0.25rem 0.5rem;
         opacity: 1;
         transform: none;
+      }
+
+      .photo-tap-zone {
+        padding: 0 0.65rem;
+      }
+
+      .photo-nav-pill {
+        padding: 0.4rem 0.55rem;
+        font-size: 0.65rem;
       }
 
       /* Lightbox controls grouped on the right for right-thumb reach */
@@ -1009,8 +1041,12 @@
     </div>
 
     <div class="lightbox-stage" id="lightboxStage">
-      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Previous photograph"></button>
-      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Next photograph"></button>
+      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Next photograph">
+        <span class="photo-nav-pill">[&larr; NEXT]</span>
+      </button>
+      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Previous photograph">
+        <span class="photo-nav-pill">[PREV &rarr;]</span>
+      </button>
       <div class="lightbox-media-box" id="lbMediaBox"></div>
     </div>
 
@@ -1236,6 +1272,7 @@
     const showreelHero = document.getElementById('showreelHero');
 
     const lightbox = document.getElementById('lightbox');
+    const lightboxStage = document.getElementById('lightboxStage');
     const lbMediaBox = document.getElementById('lbMediaBox');
     const photoTapLeft = document.getElementById('photoTapLeft');
     const photoTapRight = document.getElementById('photoTapRight');
@@ -1455,15 +1492,48 @@
       openLightbox(visibleIndices[nextPos]);
     }
 
-    // Invisible left button -> previous photo; invisible right button -> next photo
+    // Track touch swipe on lightbox stage so swipe isn't followed by a duplicate click
+    let lbTouchStartX = 0;
+    let lbTouchStartY = 0;
+    let lbSwiped = false;
+
+    lightboxStage.addEventListener('touchstart', (e) => {
+      if (!isViewingPhoto || currentGallery.length <= 1 || e.touches.length !== 1) return;
+      lbTouchStartX = e.touches[0].clientX;
+      lbTouchStartY = e.touches[0].clientY;
+      lbSwiped = false;
+    }, { passive: true });
+
+    lightboxStage.addEventListener('touchend', (e) => {
+      if (!isViewingPhoto || currentGallery.length <= 1 || !lbTouchStartX) return;
+      const deltaX = e.changedTouches[0].clientX - lbTouchStartX;
+      const deltaY = e.changedTouches[0].clientY - lbTouchStartY;
+      lbTouchStartX = 0;
+      lbTouchStartY = 0;
+
+      if (Math.abs(deltaX) > 40 && Math.abs(deltaX) > Math.abs(deltaY) * 1.2) {
+        lbSwiped = true;
+        if (deltaX < 0) {
+          // Swipe left -> next photo
+          showGalleryPhoto(currentGalleryIndex + 1);
+        } else {
+          // Swipe right -> previous photo
+          showGalleryPhoto(currentGalleryIndex - 1);
+        }
+      }
+    }, { passive: true });
+
+    // Click on left side of page -> next photo; click on right side -> previous photo
     photoTapLeft.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex - 1);
+      if (lbSwiped) { lbSwiped = false; return; }
+      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex + 1);
     });
 
     photoTapRight.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex + 1);
+      if (lbSwiped) { lbSwiped = false; return; }
+      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex - 1);
     });
 
     showreelHero.addEventListener('click', openShowreel);
