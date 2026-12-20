@@ -40,7 +40,7 @@
       overflow-x: hidden;
     }
 
-    /* Header */
+    /* Header (Desktop untouched) */
     header {
       position: sticky;
       top: 0;
@@ -238,17 +238,17 @@
       text-transform: uppercase;
     }
 
-    /* Main Flush Grid — Zero Negative Space */
+    /* Main Grid — Balanced Spacing Between Works, Desktop 3-Column Alignment Preserved */
     main {
       flex: 1;
-      padding: 0;
+      padding: 2rem;
       width: 100%;
     }
 
     .contact-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0;
+      gap: 2rem;
       width: 100%;
     }
 
@@ -257,26 +257,20 @@
       flex-direction: column;
       cursor: pointer;
       background-color: var(--bg);
-      border-right: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      transition: background-color 0.25s var(--ease);
-    }
-
-    @media (min-width: 769px) {
-      .work-item:nth-child(3n) {
-        border-right: none;
-      }
+      border: 1px solid var(--border);
+      transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease);
     }
 
     .work-item:hover {
       background-color: var(--bg-elevated);
+      border-color: #363636;
     }
 
     .work-item.hidden {
       display: none;
     }
 
-    /* Uniform Frame Container for Equal 3-Column / 2-Column Alignment */
+    /* Uniform Frame Container for Equal 3-Column Alignment */
     .frame-wrapper {
       position: relative;
       width: 100%;
@@ -452,6 +446,7 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      user-select: none;
     }
 
     .lightbox-media-box iframe {
@@ -461,7 +456,35 @@
       display: block;
     }
 
-    /* Dedicated Docked Strip for Production Stills / Photo Series (Never Overlaps Video) */
+    /* Invisible Left & Right Photo Tap/Click Zones */
+    .photo-tap-zone {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background: transparent;
+      border: none;
+      outline: none;
+      z-index: 5;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .photo-tap-zone.left {
+      left: 0;
+      cursor: w-resize;
+    }
+
+    .photo-tap-zone.right {
+      right: 0;
+      cursor: e-resize;
+    }
+
+    .photo-tap-zone.hidden {
+      display: none;
+    }
+
+    /* Dedicated Docked Strip for Production Stills / Photo Series */
     .series-dock {
       flex-shrink: 0;
       width: 100%;
@@ -559,6 +582,7 @@
 
     /* Footer */
     footer {
+      border-top: 1px solid var(--border);
       padding: 1.5rem 2rem;
       display: flex;
       justify-content: space-between;
@@ -589,13 +613,18 @@
       border-bottom-color: var(--text);
     }
 
-    /* Mobile Phones: Strict 2-Column Layout with No Negative Space */
+    /* Mobile Phones: Right-Hand Thumb-Ergonomic Alignment + Distance Between Works */
     @media (max-width: 768px) {
       header {
-        padding: 1rem 1rem;
+        padding: 0.85rem 1rem;
         flex-direction: column;
-        align-items: flex-start;
-        gap: 0.75rem;
+        align-items: flex-end;
+        text-align: right;
+        gap: 0.65rem;
+      }
+
+      .brand {
+        align-self: flex-end;
       }
 
       .header-divider {
@@ -604,13 +633,26 @@
 
       .nav-group {
         width: 100%;
-        justify-content: space-between;
-        gap: 0.75rem;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.6rem;
       }
 
       .filters {
-        gap: 0.75rem;
+        width: 100%;
+        justify-content: flex-end;
+        gap: 0.85rem;
         flex-wrap: wrap;
+      }
+
+      .filter-btn {
+        padding: 0.35rem 0.25rem;
+      }
+
+      .contact-links {
+        width: 100%;
+        justify-content: flex-end;
+        gap: 1rem;
       }
 
       .showreel-frame {
@@ -621,22 +663,30 @@
         padding: 1rem;
       }
 
+      .showreel-bottom-meta {
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        gap: 0.65rem;
+      }
+
       .showreel-cta {
-        padding: 0.45rem 0.75rem;
-        font-size: 0.68rem;
+        padding: 0.55rem 0.9rem;
+        font-size: 0.7rem;
+        align-self: flex-end;
       }
 
       .archive-bar {
         padding: 0.75rem 1rem;
       }
 
-      .contact-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0;
+      main {
+        padding: 1rem;
       }
 
-      .work-item:nth-child(2n) {
-        border-right: none;
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
       }
 
       .frame-wrapper {
@@ -644,14 +694,16 @@
       }
 
       .item-meta {
-        padding: 0.65rem 0.65rem;
+        padding: 0.65rem;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: flex-end;
+        text-align: right;
         gap: 0.2rem;
       }
 
       .item-title-group {
         width: 100%;
+        justify-content: flex-end;
       }
 
       .item-title {
@@ -662,39 +714,77 @@
         font-size: 0.62rem;
       }
 
+      /* Play tag on bottom-right for effortless right-thumb tap */
       .play-tag {
+        left: auto;
+        right: 0.5rem;
         bottom: 0.5rem;
-        left: 0.5rem;
         font-size: 0.6rem;
-        padding: 0.2rem 0.4rem;
+        padding: 0.22rem 0.45rem;
         opacity: 1;
         transform: none;
       }
 
-      .lightbox-top,
-      .series-dock,
+      /* Lightbox controls grouped on the right for right-thumb reach */
+      .lightbox-top {
+        padding: 0.75rem 1rem;
+        justify-content: space-between;
+      }
+
+      .lightbox-controls {
+        margin-left: auto;
+        gap: 0.45rem;
+      }
+
+      .lb-btn {
+        padding: 0.48rem 0.75rem;
+        font-size: 0.72rem;
+      }
+
+      .series-dock {
+        padding: 0.65rem 1rem;
+        justify-content: flex-end;
+      }
+
+      .series-strip {
+        margin-left: auto;
+      }
+
       .lightbox-footer {
         padding: 0.75rem 1rem;
+        justify-content: flex-end;
+        text-align: right;
+      }
+
+      .lb-title-wrap {
+        align-items: flex-end;
+        width: 100%;
+      }
+
+      .lb-details {
+        justify-content: flex-end;
+        gap: 0.85rem;
       }
 
       .lb-logline {
         display: none;
       }
 
-      /* Mobile Footer Stacks in 2 Columns */
+      /* Mobile Footer Right-Aligned 2 Columns for Right-Thumb Reach */
       footer {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
         padding: 1.25rem 1rem;
         align-items: start;
+        text-align: right;
       }
 
       .footer-left,
       .footer-right {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 0.5rem;
+        align-items: flex-end;
+        gap: 0.55rem;
       }
     }
   </style>
@@ -745,7 +835,7 @@
     <span id="itemCount">11 ENTRIES</span>
   </div>
 
-  <!-- 2. All Works Grid (3 Columns Desktop / 2 Columns Mobile, Zero Negative Space) -->
+  <!-- 2. All Works Grid (3 Columns Desktop / 2 Columns Mobile) -->
   <main>
     <section class="contact-grid" id="archiveGrid" aria-label="Selected Works">
 
@@ -925,11 +1015,13 @@
       </div>
     </div>
 
-    <div class="lightbox-stage">
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Previous photograph"></button>
+      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Next photograph"></button>
       <div class="lightbox-media-box" id="lbMediaBox"></div>
     </div>
 
-    <!-- Separate Docked Bar for Production Stills / Photo Series (Zero Collision with Video) -->
+    <!-- Separate Docked Bar for Production Stills / Photo Series -->
     <div class="series-dock hidden" id="seriesDock">
       <span class="series-dock-label" id="seriesDockLabel">PRODUCTION STILLS</span>
       <div class="series-strip" id="seriesStrip"></div>
@@ -963,7 +1055,6 @@
   </footer>
 
   <script>
-    // Separate Showreel Object (Shown ONLY when "All" is selected)
     const showreelItem = {
       id: "00",
       title: "Cinematography & Color Showreel (2026)",
@@ -1152,6 +1243,8 @@
 
     const lightbox = document.getElementById('lightbox');
     const lbMediaBox = document.getElementById('lbMediaBox');
+    const photoTapLeft = document.getElementById('photoTapLeft');
+    const photoTapRight = document.getElementById('photoTapRight');
     const seriesDock = document.getElementById('seriesDock');
     const seriesDockLabel = document.getElementById('seriesDockLabel');
     const seriesStrip = document.getElementById('seriesStrip');
@@ -1170,15 +1263,16 @@
     let currentFilter = 'all';
     let currentIndex = 0;
     let isShowreelOpen = false;
+    let currentGallery = [];
+    let currentGalleryIndex = 0;
+    let isViewingPhoto = false;
 
-    // Category Filtering: [all, short, reel, photograph]
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
         filterButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         currentFilter = btn.dataset.filter;
 
-        // Showreel is visible ONLY when "all" is active
         showreelHero.classList.toggle('hidden', currentFilter !== 'all');
 
         let visibleCount = 0;
@@ -1192,6 +1286,12 @@
       });
     });
 
+    function updatePhotoTapZones(show) {
+      isViewingPhoto = show;
+      photoTapLeft.classList.toggle('hidden', !show);
+      photoTapRight.classList.toggle('hidden', !show);
+    }
+
     function renderMediaImage(src, alt) {
       lbMediaBox.innerHTML = '';
       const img = document.createElement('img');
@@ -1201,6 +1301,7 @@
     }
 
     function renderMediaEmbed(embedUrl, title) {
+      updatePhotoTapZones(false);
       lbMediaBox.innerHTML = '';
       const sep = embedUrl.includes('?') ? '&' : '?';
       const iframe = document.createElement('iframe');
@@ -1211,9 +1312,31 @@
       lbMediaBox.appendChild(iframe);
     }
 
+    function showGalleryPhoto(gIdx) {
+      if (!currentGallery.length) return;
+      const item = isShowreelOpen ? showreelItem : archiveData[currentIndex];
+      currentGalleryIndex = (gIdx + currentGallery.length) % currentGallery.length;
+
+      const filmBtn = seriesStrip.querySelector('.lb-btn');
+      if (filmBtn) filmBtn.classList.remove('active');
+
+      seriesStrip.querySelectorAll('.series-thumb').forEach((t, idx) => {
+        t.classList.toggle('active', idx === currentGalleryIndex);
+      });
+
+      renderMediaImage(currentGallery[currentGalleryIndex], `${item.title} — ${currentGalleryIndex + 1}`);
+      updatePhotoTapZones(currentGallery.length > 1);
+
+      if (!isShowreelOpen) {
+        lbCounter.textContent = `${item.id} / ${String(archiveData.length).padStart(2, '0')} — PHOTO ${currentGalleryIndex + 1}/${currentGallery.length}`;
+      }
+    }
+
     function populateLightbox(item, counterLabel, showNav) {
       seriesStrip.innerHTML = '';
       seriesDock.classList.add('hidden');
+      currentGallery = item.gallery || [];
+      currentGalleryIndex = 0;
 
       prevBtn.style.display = showNav ? 'inline-block' : 'none';
       nextBtn.style.display = showNav ? 'inline-block' : 'none';
@@ -1222,13 +1345,14 @@
         renderMediaEmbed(item.embedUrl, item.title);
       } else {
         renderMediaImage(item.poster, item.title);
+        updatePhotoTapZones(currentGallery.length > 1);
       }
 
-      if (item.gallery && item.gallery.length > 0) {
+      if (currentGallery.length > 0) {
         seriesDock.classList.remove('hidden');
         seriesDockLabel.textContent = item.embedUrl
-          ? `PRODUCTION STILLS (${item.gallery.length})`
-          : `PHOTO SERIES (${item.gallery.length})`;
+          ? `PRODUCTION STILLS (${currentGallery.length})`
+          : `PHOTO SERIES (${currentGallery.length})`;
 
         if (item.embedUrl) {
           const vidBtn = document.createElement('button');
@@ -1238,28 +1362,25 @@
           vidBtn.addEventListener('click', () => {
             seriesStrip.querySelectorAll('.series-thumb').forEach(t => t.classList.remove('active'));
             vidBtn.classList.add('active');
+            lbCounter.textContent = counterLabel;
             renderMediaEmbed(item.embedUrl, item.title);
           });
           seriesStrip.appendChild(vidBtn);
         }
 
-        item.gallery.forEach((src, gIdx) => {
+        currentGallery.forEach((src, gIdx) => {
           const thumb = document.createElement('img');
           thumb.src = src;
           thumb.alt = `${item.title} frame ${gIdx + 1}`;
           thumb.className = 'series-thumb' + (gIdx === 0 && !item.embedUrl ? ' active' : '');
-          thumb.addEventListener('click', () => {
-            const filmBtn = seriesStrip.querySelector('.lb-btn');
-            if (filmBtn) filmBtn.classList.remove('active');
-            seriesStrip.querySelectorAll('.series-thumb').forEach(t => t.classList.remove('active'));
-            thumb.classList.add('active');
-            renderMediaImage(src, `${item.title} — ${gIdx + 1}`);
-          });
+          thumb.addEventListener('click', () => showGalleryPhoto(gIdx));
           seriesStrip.appendChild(thumb);
         });
       }
 
-      lbCounter.textContent = counterLabel;
+      lbCounter.textContent = (!item.embedUrl && currentGallery.length > 0)
+        ? `${counterLabel} — PHOTO 1/${currentGallery.length}`
+        : counterLabel;
       lbTitle.textContent = item.title;
       lbLogline.textContent = item.logline || '';
       lbRole.textContent = item.role;
@@ -1287,6 +1408,7 @@
       lightbox.classList.remove('open');
       document.body.style.overflow = '';
       lbMediaBox.innerHTML = '';
+      updatePhotoTapZones(false);
       isShowreelOpen = false;
     }
 
@@ -1300,6 +1422,17 @@
       const nextPos = (pos + direction + visibleIndices.length) % visibleIndices.length;
       openLightbox(visibleIndices[nextPos]);
     }
+
+    // Invisible left button -> previous photo; invisible right button -> next photo
+    photoTapLeft.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex - 1);
+    });
+
+    photoTapRight.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex + 1);
+    });
 
     showreelHero.addEventListener('click', openShowreel);
     showreelHero.addEventListener('keydown', (e) => {
@@ -1322,8 +1455,14 @@
     document.addEventListener('keydown', (e) => {
       if (!lightbox.classList.contains('open')) return;
       if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowRight') stepLightbox(1);
-      if (e.key === 'ArrowLeft') stepLightbox(-1);
+      if (e.key === 'ArrowRight') {
+        if (isViewingPhoto && currentGallery.length > 1) showGalleryPhoto(currentGalleryIndex + 1);
+        else stepLightbox(1);
+      }
+      if (e.key === 'ArrowLeft') {
+        if (isViewingPhoto && currentGallery.length > 1) showGalleryPhoto(currentGalleryIndex - 1);
+        else stepLightbox(-1);
+      }
     });
   </script>
 </body>
