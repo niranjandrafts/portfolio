@@ -1008,8 +1008,8 @@
     </div>
 
     <div class="lightbox-stage" id="lightboxStage">
-      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Next photograph"></button>
-      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Previous photograph"></button>
+      <button type="button" class="photo-tap-zone left hidden" id="photoTapLeft" aria-label="Previous photograph"></button>
+      <button type="button" class="photo-tap-zone right hidden" id="photoTapRight" aria-label="Next photograph"></button>
       <div class="lightbox-media-box" id="lbMediaBox"></div>
     </div>
 
@@ -1486,17 +1486,17 @@
       }
     }, { passive: true });
 
-    // Invisible left half click -> next photo; invisible right half click -> previous photo
+    // Invisible left half click -> previous photo; invisible right half click -> next photo
     photoTapLeft.addEventListener('click', (e) => {
       e.stopPropagation();
       if (lbSwiped) { lbSwiped = false; return; }
-      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex + 1);
+      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex - 1);
     });
 
     photoTapRight.addEventListener('click', (e) => {
       e.stopPropagation();
       if (lbSwiped) { lbSwiped = false; return; }
-      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex - 1);
+      if (isViewingPhoto) showGalleryPhoto(currentGalleryIndex + 1);
     });
 
     showreelHero.addEventListener('click', openShowreel);
