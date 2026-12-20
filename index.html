@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NIRANJAN C S — Reels, Short Films & Photographs</title>
+  <title>NIRANJAN C S</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -317,14 +317,13 @@
       transform: translateY(0);
     }
 
-    /* Metadata Caption Below Frame — All Fields Left-Aligned */
+    /* Metadata Caption Below Frame — Title Only, Left-Aligned */
     .item-meta {
-      padding: 0.95rem 1rem;
+      padding: 0.85rem 1rem;
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
+      align-items: center;
+      justify-content: flex-start;
       text-align: left;
-      gap: 0.35rem;
     }
 
     .item-title-group {
@@ -336,35 +335,11 @@
     }
 
     .item-title {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 400;
       color: var(--text);
       letter-spacing: -0.01em;
       text-align: left;
-    }
-
-    .item-specs {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      text-align: left;
-      gap: 0.18rem;
-      width: 100%;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.66rem;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-
-    .item-specs span {
-      display: block;
-      text-align: left;
-      width: 100%;
-    }
-
-    .item-specs strong {
-      color: var(--text);
-      font-weight: 400;
     }
 
     /* Fullscreen Lightbox Modal (Desktop & Mobile) */
@@ -635,7 +610,7 @@
       border-bottom-color: var(--text);
     }
 
-    /* Mobile Phones: 1-Column Vertical Stack + Natural Thumbnail Aspect Ratios + Left-Aligned Metadata */
+    /* Mobile Phones: 1-Column Vertical Stack + Natural Thumbnail Aspect Ratios + Title Only Left-Aligned */
     @media (max-width: 768px) {
       header {
         padding: 0.85rem 1rem;
@@ -737,22 +712,16 @@
         object-fit: contain;
       }
 
-      /* Keep alignment of title, role, format, etc. to the left */
+      /* Title only, aligned to the left */
       .item-meta {
-        padding: 0.8rem 0.85rem;
-        flex-direction: column;
+        padding: 0.75rem 0.85rem;
         align-items: flex-start;
+        justify-content: flex-start;
         text-align: left;
-        gap: 0.3rem;
       }
 
       .item-title {
-        font-size: 0.88rem;
-        text-align: left;
-      }
-
-      .item-specs {
-        font-size: 0.65rem;
+        font-size: 0.86rem;
         text-align: left;
       }
 
@@ -881,7 +850,7 @@
     <span id="itemCount">11 ENTRIES</span>
   </div>
 
-  <!-- 2. All Works Grid (3 Columns Desktop / 1 Column Mobile with Left-Aligned Metadata) -->
+  <!-- 2. All Works Grid (Title Only on Thumbnail Cards) -->
   <main id="mainContent">
     <section class="contact-grid" id="archiveGrid" aria-label="Selected Works">
 
@@ -894,12 +863,6 @@
         <div class="item-meta">
           <div class="item-title-group">
             <h2 class="item-title">Battle of Dukes</h2>
-          </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Direction / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>2.35:1 CinemaScope (5 mins 54 secs)</strong></span>
-            <span>SETUP: <strong>Sony A7M4 | Sony A7S3</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
           </div>
         </div>
       </article>
@@ -914,12 +877,6 @@
           <div class="item-title-group">
             <h2 class="item-title">Saree Reel — Mayura Designs</h2>
           </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>2.35:1 Reel (35 secs)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
-          </div>
         </div>
       </article>
 
@@ -933,12 +890,6 @@
           <div class="item-title-group">
             <h2 class="item-title">Syndrone Polo Shirt Reel</h2>
           </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>4:3 Reel (20 secs)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
-          </div>
         </div>
       </article>
 
@@ -950,12 +901,6 @@
         <div class="item-meta">
           <div class="item-title-group">
             <h2 class="item-title">Aldren</h2>
-          </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Photography</strong></span>
-            <span>FORMAT: <strong>3:2 Original Frame (6 Photos)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
           </div>
         </div>
       </article>
@@ -969,12 +914,6 @@
           <div class="item-title-group">
             <h2 class="item-title">Arsha</h2>
           </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Photography</strong></span>
-            <span>FORMAT: <strong>3:2 Original Frame (6 Photos)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8</strong></span>
-            <span>YEAR: <strong>2025</strong></span>
-          </div>
         </div>
       </article>
 
@@ -986,12 +925,6 @@
         <div class="item-meta">
           <div class="item-title-group">
             <h2 class="item-title">Diya</h2>
-          </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Photography</strong></span>
-            <span>FORMAT: <strong>2.35:1 Anamorphic Frame (6 Photos)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
           </div>
         </div>
       </article>
@@ -1006,12 +939,6 @@
           <div class="item-title-group">
             <h2 class="item-title">Hridyam Sarees Ad Film</h2>
           </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Cinematography / Editing / Color</strong></span>
-            <span>FORMAT: <strong>1.90:1 DCI Full (02 mins 06 secs)</strong></span>
-            <span>SETUP: <strong>Sony a6700 — 50mm F1.8 | 24mm F1.4</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
-          </div>
         </div>
       </article>
 
@@ -1024,12 +951,6 @@
         <div class="item-meta">
           <div class="item-title-group">
             <h2 class="item-title">Chandra from DC Reimagined</h2>
-          </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>2.35:1 Reel (30 secs)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
           </div>
         </div>
       </article>
@@ -1044,12 +965,6 @@
           <div class="item-title-group">
             <h2 class="item-title">GoodFellas</h2>
           </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>4:3 Reel (39 secs)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — 50mm F1.8 | Tamron 17-35mm F2.8</strong></span>
-            <span>YEAR: <strong>2026</strong></span>
-          </div>
         </div>
       </article>
 
@@ -1063,12 +978,6 @@
           <div class="item-title-group">
             <h2 class="item-title">Thedathe Music Video</h2>
           </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Direction / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>4:3 Music Video (3 mins 53 secs)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — 50mm F1.8 | Tamron 17-35mm F2.8</strong></span>
-            <span>YEAR: <strong>2025</strong></span>
-          </div>
         </div>
       </article>
 
@@ -1081,12 +990,6 @@
         <div class="item-meta">
           <div class="item-title-group">
             <h2 class="item-title">Lokah Recreation</h2>
-          </div>
-          <div class="item-specs">
-            <span>ROLE: <strong>Reels / Cinematography / Editing</strong></span>
-            <span>FORMAT: <strong>2.35:1 Reel (31 secs)</strong></span>
-            <span>SETUP: <strong>Sony A6600 — Sony 50mm F1.8 FE</strong></span>
-            <span>YEAR: <strong>2025</strong></span>
           </div>
         </div>
       </article>
@@ -1153,7 +1056,7 @@
       role: "Direction / Cinematography / Editing / Color",
       gear: "Sony A6600 | Sony A6700 | Sony A7S3",
       year: "2026",
-      logline: "Selected frames across short films, music videos, commercial reels, and DaVinci Resolve color grades.",
+      logline: "Selected frames across short films, music videos, reels.",
       poster: "img/Thumbnails/SR.jpg",
       embedUrl: "https://www.youtube.com/embed/YDvflUKptTM",
       gallery: []
@@ -1164,7 +1067,7 @@
         id: "01",
         title: "Battle of Dukes",
         type: "short",
-        format: "2.35:1 CinemaScope (5 mins 54 secs)",
+        format: "2.35:1 (5 mins 54 secs)",
         role: "Direction / Cinematography / Editing",
         gear: "Sony A7M4 | Sony A7S3 — 50mm F1.8 | 24mm F1.4",
         year: "2026",
@@ -1177,7 +1080,7 @@
         id: "02",
         title: "Saree Reel for Mayura Designs",
         type: "reel",
-        format: "2.35:1 Reel (35 secs)",
+        format: "4:3 Reel (35 secs)",
         role: "Reels / Cinematography / Editing",
         gear: "Sony A6600 — Sony 50mm F1.8 FE",
         year: "2026",
@@ -1243,7 +1146,7 @@
         id: "06",
         title: "Diya",
         type: "photograph",
-        format: "2.35:1 Anamorphic Frame (6 Photos)",
+        format: "2.35:1 (6 Photos)",
         role: "Photography",
         gear: "Sony A6600 — Sony 50mm F1.8",
         year: "2026",
@@ -1263,7 +1166,7 @@
         id: "07",
         title: "Hridyam Sarees Ad Film",
         type: "short",
-        format: "1.90:1 DCI Full (02 mins 06 secs)",
+        format: "1.90:1 (02 mins 06 secs)",
         role: "Cinematography / Editing / Color",
         gear: "Sony a6700 — 50mm F1.8 | 24mm F1.4",
         year: "2026",
@@ -1315,7 +1218,7 @@
         id: "11",
         title: "Lokah Recreation",
         type: "reel",
-        format: "2.35:1 Reel (31 secs)",
+        format: "1:85:1 Reel (31 secs)",
         role: "Reels / Cinematography / Editing",
         gear: "Sony A6600 — Sony 50mm F1.8 FE",
         year: "2025",
